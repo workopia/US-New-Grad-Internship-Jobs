@@ -1,7 +1,19 @@
 {
- "asOf": "2026-11-29",
- "count": 1134,
+ "asOf": "2026-11-30",
+ "count": 1131,
  "jobs": {
+  "b08aa7c9a215a2f20081f734d549c274": {
+   "id": "b08aa7c9a215a2f20081f734d549c274",
+   "company": "Sodexo North America",
+   "role": "Sodexo Strategic Intern",
+   "location": "Washington D C"
+  },
+  "259dc1088a10638cea2075b903169685": {
+   "id": "259dc1088a10638cea2075b903169685",
+   "company": "Sodexo North America",
+   "role": "Sodexo Live! Intern",
+   "location": "Miami"
+  },
   "f74bbbd33024f62c458098f7adc139a7": {
    "id": "f74bbbd33024f62c458098f7adc139a7",
    "company": "Coty",
@@ -31,18 +43,6 @@
    "company": "Reckitt Benckiser",
    "role": "Mkt Intern Veet Fr Bnl",
    "location": "United States"
-  },
-  "b08aa7c9a215a2f20081f734d549c274": {
-   "id": "b08aa7c9a215a2f20081f734d549c274",
-   "company": "Sodexo North America",
-   "role": "Sodexo Strategic Intern",
-   "location": "Washington D C"
-  },
-  "259dc1088a10638cea2075b903169685": {
-   "id": "259dc1088a10638cea2075b903169685",
-   "company": "Sodexo North America",
-   "role": "Sodexo Live! Intern",
-   "location": "Miami"
   },
   "233f431fc81a0324849263cd5c19a458": {
    "id": "233f431fc81a0324849263cd5c19a458",
@@ -482,6 +482,12 @@
    "role": "Legal Intern (summer 2027)",
    "location": "Cincinnati"
   },
+  "b5adc5ff6f275e4339700af5c1a50ee4": {
+   "id": "b5adc5ff6f275e4339700af5c1a50ee4",
+   "company": "Ao Ds",
+   "role": "Remote - Client Relations Manager Trainee",
+   "location": "Windsor"
+  },
   "90b6795262a4a7a33bfbd3568e7c0dc0": {
    "id": "90b6795262a4a7a33bfbd3568e7c0dc0",
    "company": "The Indian Hotels Company Ltd",
@@ -499,12 +505,6 @@
    "company": "Goodwill of Central and Northern Arizona",
    "role": "Retail Store Manager In Training",
    "location": "Cooper Store (Chandler Blvd. & Cooper Rd.)"
-  },
-  "88aeab0861dcc605a52fa0de1a2d3abe": {
-   "id": "88aeab0861dcc605a52fa0de1a2d3abe",
-   "company": "Ao Ds",
-   "role": "Remote - Client Relations Manager Trainee",
-   "location": "St. Petersburg +1"
   },
   "8b4f3f19e06ba5d5c91f8f4637a5eca8": {
    "id": "8b4f3f19e06ba5d5c91f8f4637a5eca8",
@@ -1430,12 +1430,6 @@
    "role": "Information Security Intern, Summer 2027 (hybrid)",
    "location": "New York"
   },
-  "3f847b78e37175c15505e77e3991285e": {
-   "id": "3f847b78e37175c15505e77e3991285e",
-   "company": "Chamberlain Group",
-   "role": "Software Engineer 1, Middleware (intern Conversion)",
-   "location": "Chicago"
-  },
   "a4c929854c16cbe470500b56212638e5": {
    "id": "a4c929854c16cbe470500b56212638e5",
    "company": "IBM",
@@ -1952,17 +1946,71 @@
    "role": "Warehouse Mgmt. Systems (wms) Analyst Ii",
    "location": "Lockbourne"
   },
+  "f17f5c6cd3804e96115fe19a6af04d9d": {
+   "id": "f17f5c6cd3804e96115fe19a6af04d9d",
+   "company": "CBRE Group",
+   "role": "Facility Administration Support Specialist",
+   "location": "Unknown +1"
+  },
+  "8c3f64d93f5ab2ab521daac99573c2cb": {
+   "id": "8c3f64d93f5ab2ab521daac99573c2cb",
+   "company": "Ao Ds",
+   "role": "Policy Services Specialist - Work From Home",
+   "location": "Essex Junction"
+  },
+  "ff5f79bc1c6dc97d44bf7331d5c15e4f": {
+   "id": "ff5f79bc1c6dc97d44bf7331d5c15e4f",
+   "company": "Ao Ds",
+   "role": "Fully Remote - Coverage Support Specialist",
+   "location": "South Jordan +2"
+  },
+  "86db8e1fb30fe02d2bffae4713aa43e4": {
+   "id": "86db8e1fb30fe02d2bffae4713aa43e4",
+   "company": "Ao Ds",
+   "role": "Work From Home - Policy Services Specialist",
+   "location": "Springfield +1"
+  },
+  "0f876ffb4e87c7699d59f30d352f14fb": {
+   "id": "0f876ffb4e87c7699d59f30d352f14fb",
+   "company": "Ao Ds",
+   "role": "At-home Family Services Specialist",
+   "location": "East Orange +2"
+  },
+  "a3ade462fc9f31f97b07afb21a74f0f0": {
+   "id": "a3ade462fc9f31f97b07afb21a74f0f0",
+   "company": "Ao Ds",
+   "role": "Wfh Member Support Specialist",
+   "location": "New York"
+  },
+  "5d140457b7e2f330892f965f5f8eed3d": {
+   "id": "5d140457b7e2f330892f965f5f8eed3d",
+   "company": "Ao Ds",
+   "role": "Work From Home - Part-time Coverage Support Specialist",
+   "location": "Belgrade"
+  },
+  "70eb8f9abda0e319d50dc54d57175771": {
+   "id": "70eb8f9abda0e319d50dc54d57175771",
+   "company": "Ao Ds",
+   "role": "Remote - Coverage Support Specialist",
+   "location": "New York"
+  },
+  "ff8fdb36fdc0cdcf4fabc7efd10c6c86": {
+   "id": "ff8fdb36fdc0cdcf4fabc7efd10c6c86",
+   "company": "HCLTech UK",
+   "role": "Technical Specialist - .net C#, Angular",
+   "location": "United States"
+  },
+  "4a89deda7b046a9bc34389a30f953a3e": {
+   "id": "4a89deda7b046a9bc34389a30f953a3e",
+   "company": "Wise Tech Center",
+   "role": "Freelance Vs. Full-time: Which Career Path Is Right For You?",
+   "location": "Unknown"
+  },
   "a108fc42bbc340a1b11ae0c13d140432": {
    "id": "a108fc42bbc340a1b11ae0c13d140432",
    "company": "Scotiabank",
    "role": "Software Engineer- Cash Management Technology",
    "location": "Kansas City"
-  },
-  "6fa584eb53e5995fcc0982a394ad3750": {
-   "id": "6fa584eb53e5995fcc0982a394ad3750",
-   "company": "Ao Ds",
-   "role": "Fully Remote - Coverage Support Specialist",
-   "location": "Kenosha +2"
   },
   "c0b2ad6528e98c536a3805e82ad29552": {
    "id": "c0b2ad6528e98c536a3805e82ad29552",
@@ -1970,29 +2018,11 @@
    "role": "Remote - Policy Services Specialist",
    "location": "South Jordan +2"
   },
-  "127465c5288b58b0800596314dff0290": {
-   "id": "127465c5288b58b0800596314dff0290",
-   "company": "Ao Ds",
-   "role": "At-home Family Services Specialist",
-   "location": "Tulsa +2"
-  },
   "8e4df4baa71c44e106f2f88f32e25354": {
    "id": "8e4df4baa71c44e106f2f88f32e25354",
    "company": "Ao Ds",
    "role": "Coverage Support Specialist - Work From Home",
    "location": "Dallas"
-  },
-  "ab932866dfd24c75cbc7ff4d904adffb": {
-   "id": "ab932866dfd24c75cbc7ff4d904adffb",
-   "company": "Ao Ds",
-   "role": "Work From Home - Policy Services Specialist",
-   "location": "Overland Park +1"
-  },
-  "b0134758ec83c00de994372aef975d08": {
-   "id": "b0134758ec83c00de994372aef975d08",
-   "company": "Ao Ds",
-   "role": "Work From Home - Part-time Coverage Support Specialist",
-   "location": "New York"
   },
   "486c72c1b564cc86dfbf43b6f68bc247": {
    "id": "486c72c1b564cc86dfbf43b6f68bc247",
@@ -2090,6 +2120,12 @@
    "role": "Functional Analyst - Resource & Budget Management",
    "location": "United States"
   },
+  "2913dac9365e3935b1505dd80f330342": {
+   "id": "2913dac9365e3935b1505dd80f330342",
+   "company": "Amazon",
+   "role": "IT Support Associate II",
+   "location": "Sparrows Point"
+  },
   "af8a38524d798ba002d36b2c2a055717": {
    "id": "af8a38524d798ba002d36b2c2a055717",
    "company": "NetSuite",
@@ -2149,18 +2185,6 @@
    "company": "Carrabba's",
    "role": "Server Support",
    "location": "Los Angeles"
-  },
-  "de340a2195c7498bf95976d4797f74ca": {
-   "id": "de340a2195c7498bf95976d4797f74ca",
-   "company": "Ao Ds",
-   "role": "Wfh Member Support Specialist",
-   "location": "Sandy +1"
-  },
-  "9b77b81179bc247cd5274e593df9bc2e": {
-   "id": "9b77b81179bc247cd5274e593df9bc2e",
-   "company": "Ao Ds",
-   "role": "Remote - Coverage Support Specialist",
-   "location": "Camden"
   },
   "40f2290344bcd32ceeef77cdb8be1813": {
    "id": "40f2290344bcd32ceeef77cdb8be1813",
@@ -2389,36 +2413,6 @@
    "company": "Google",
    "role": "Silicon Infrastructure Engineer Ii",
    "location": "San Jose"
-  },
-  "915bbcef7ae51043efe5f98b8e0deef3": {
-   "id": "915bbcef7ae51043efe5f98b8e0deef3",
-   "company": "Lockheed Martin",
-   "role": "Software Engineer Stf - E4",
-   "location": "Bridgeport"
-  },
-  "f2fa0d4a8016e087597baaf45cfd1056": {
-   "id": "f2fa0d4a8016e087597baaf45cfd1056",
-   "company": "Lockheed Martin",
-   "role": "Software Engineer Asc - E1",
-   "location": "Orlando"
-  },
-  "abb474f7a738002759f706d20b0abc98": {
-   "id": "abb474f7a738002759f706d20b0abc98",
-   "company": "Lockheed Martin",
-   "role": "Software Engineer Stf - Level 4 (secret)",
-   "location": "Denver"
-  },
-  "d0a838543d56eed9f9f6b7318b034839": {
-   "id": "d0a838543d56eed9f9f6b7318b034839",
-   "company": "Lockheed Martin",
-   "role": "Software Engineer Stf - Level 4",
-   "location": "Denver"
-  },
-  "02ca19549f238e7acfb871f78a966492": {
-   "id": "02ca19549f238e7acfb871f78a966492",
-   "company": "Lockheed Martin",
-   "role": "Cyber Software Eng - E2",
-   "location": "New York"
   },
   "ae59c3c3e4b1cc39e1a2e07fedaf92c2": {
    "id": "ae59c3c3e4b1cc39e1a2e07fedaf92c2",
@@ -3050,12 +3044,6 @@
    "role": "Data Analyst - New Grad",
    "location": "New York"
   },
-  "f5e40038005452f3bc93a9ebd24bd76a": {
-   "id": "f5e40038005452f3bc93a9ebd24bd76a",
-   "company": "AIG",
-   "role": "2027 Early Careers: Analyst, Data Office: Business Intelligence – United States, Multiple Cities",
-   "location": "Atlanta"
-  },
   "337fbb2090abc2529ddd2387001e5a41": {
    "id": "337fbb2090abc2529ddd2387001e5a41",
    "company": "U.S. Bank",
@@ -3127,6 +3115,12 @@
    "company": "Tetra Pak",
    "role": "Job Title: Future Talent - Automation Engineer",
    "location": "United States"
+  },
+  "wantedly_2645527": {
+   "id": "wantedly_2645527",
+   "company": "CLOVE合同会社",
+   "role": "DatabricksとPower BIで経営判断を支えるデータ基盤をつくる",
+   "location": "東京都 +1"
   },
   "922465b7b7bbabf8fccb532782502722": {
    "id": "922465b7b7bbabf8fccb532782502722",
@@ -3529,12 +3523,6 @@
    "company": "Jobgether",
    "role": "Investment Banking Excel Expert, Ai Expert - Remote (miami, Fl)",
    "location": "Miami"
-  },
-  "b5cfcc0a5e19fe5f270e3eb891448777": {
-   "id": "b5cfcc0a5e19fe5f270e3eb891448777",
-   "company": "Eulerity",
-   "role": "Big Data Analyst [finance]",
-   "location": "New York"
   },
   "acf870aa8eb613d740e6fdfd2b4ac108": {
    "id": "acf870aa8eb613d740e6fdfd2b4ac108",
@@ -4376,12 +4364,6 @@
    "role": "Lead Demand Planner (2027 New College Graduate)",
    "location": "Texas"
   },
-  "96d8054b1a5469863a0144ddc5d943c0": {
-   "id": "96d8054b1a5469863a0144ddc5d943c0",
-   "company": "Axalta",
-   "role": "Mobility Rotation Program - Supply Chain",
-   "location": "Greater Detroit"
-  },
   "8ef16422a3e391b1048dd4f4e1e696b8": {
    "id": "8ef16422a3e391b1048dd4f4e1e696b8",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -4405,6 +4387,42 @@
    "company": "IBM",
    "role": "Associate Management Consultant Apprentice (Public Sector)",
    "location": "Multiple Cities +1"
+  },
+  "2b28f1eed23b98e53a75e47e720e7a8a": {
+   "id": "2b28f1eed23b98e53a75e47e720e7a8a",
+   "company": "EY",
+   "role": "Pasante De Consultoría De Impuestos",
+   "location": "Quito"
+  },
+  "142a90aecd518b622c0bc4f00cf0aebc": {
+   "id": "142a90aecd518b622c0bc4f00cf0aebc",
+   "company": "Mecalux SA",
+   "role": "Job Title: Consultor/a Sap Fi Co",
+   "location": "Unknown +1"
+  },
+  "73f086c03599be621182ab75161a22b3": {
+   "id": "73f086c03599be621182ab75161a22b3",
+   "company": "HGS Ltd",
+   "role": "Junior Accountant",
+   "location": "United States"
+  },
+  "6b47cd11c6a7500032184f28f69c7943": {
+   "id": "6b47cd11c6a7500032184f28f69c7943",
+   "company": "GXO Logistics",
+   "role": "Operations Analyst - 1st Shift",
+   "location": "Search By Postal Code"
+  },
+  "ef3e694cc2f46eaf6fca002514c4c5c9": {
+   "id": "ef3e694cc2f46eaf6fca002514c4c5c9",
+   "company": "UCLA Health",
+   "role": "Endpoint Operations Support Analyst",
+   "location": "Los Angeles"
+  },
+  "1e283d0588bff0ec5ce9d8671fe07eab": {
+   "id": "1e283d0588bff0ec5ce9d8671fe07eab",
+   "company": "City of Atlanta",
+   "role": "Performance Audit Supervisor",
+   "location": "Atlanta"
   },
   "03f7da4e9916bb7e374e3c5d08b5e93f": {
    "id": "03f7da4e9916bb7e374e3c5d08b5e93f",
@@ -4453,6 +4471,12 @@
    "company": "Diageo PLC",
    "role": "Junior Financial Accountant - Commodity Price Risk Management Team",
    "location": "Budapest"
+  },
+  "8a501c8be23e33a6b26acbfbe6f3cb99": {
+   "id": "8a501c8be23e33a6b26acbfbe6f3cb99",
+   "company": "HR Path",
+   "role": "Consultor (a) Sap Sf Onboarding",
+   "location": "United States"
   },
   "a8efe1dcb0179a50adde7e3ef4a235f8": {
    "id": "a8efe1dcb0179a50adde7e3ef4a235f8",
@@ -4844,48 +4868,6 @@
    "role": "Business Analyst, Advanced Integrity Division",
    "location": "Columbus"
   },
-  "99198b83ab0c2dc226d22bb356a1de6b": {
-   "id": "99198b83ab0c2dc226d22bb356a1de6b",
-   "company": "Aps Com Corp",
-   "role": "Finance & Business Operations (fbo) Financial Analyst I",
-   "location": "Search By Postal Code"
-  },
-  "df9cc23e4fe5e38e25a5bcc83c61ffe4": {
-   "id": "df9cc23e4fe5e38e25a5bcc83c61ffe4",
-   "company": "Public Storage",
-   "role": "Real Estate Financial Analyst",
-   "location": "San Francisco"
-  },
-  "1e3db56623f5f0c95f0ec0b26b2de769": {
-   "id": "1e3db56623f5f0c95f0ec0b26b2de769",
-   "company": "Bausch Health Companies",
-   "role": "Legal & Compliance Specialist",
-   "location": "Unknown +1"
-  },
-  "05a7d808a035c74c34aea13fc49e993b": {
-   "id": "05a7d808a035c74c34aea13fc49e993b",
-   "company": "FPL",
-   "role": "Financial Analyst I",
-   "location": "Search By Postal Code"
-  },
-  "28b65ff79def4a9777204ca490fa4c38": {
-   "id": "28b65ff79def4a9777204ca490fa4c38",
-   "company": "JRC",
-   "role": "Program Analyst, Strategic Weapons Systems",
-   "location": "Dahlgren"
-  },
-  "7b4c10c434ac0dbdfd40f8f9f70d999a": {
-   "id": "7b4c10c434ac0dbdfd40f8f9f70d999a",
-   "company": "United Airlines Holdings",
-   "role": "Associate Analyst - Operations Performance & Analytics",
-   "location": "Chicago"
-  },
-  "3bb752b45b2d36e13d850efb8d4365ce": {
-   "id": "3bb752b45b2d36e13d850efb8d4365ce",
-   "company": "Lockheed Martin",
-   "role": "Business Development Analyst - E2",
-   "location": "Denver"
-  },
   "640b691a8623f15b6f2efc067cbffe41": {
    "id": "640b691a8623f15b6f2efc067cbffe41",
    "company": "Prisma Health",
@@ -4904,11 +4886,257 @@
    "role": "Laboratory Technician R&amp;D Liquids",
    "location": "New York"
   },
+  "a748b34bb11b50c03ebe2ac419af7074": {
+   "id": "a748b34bb11b50c03ebe2ac419af7074",
+   "company": "Walmart",
+   "role": "Certified Pharmacy Technician",
+   "location": "Dallas"
+  },
+  "4aa794f32aaa7ff2fe624007cfea128b": {
+   "id": "4aa794f32aaa7ff2fe624007cfea128b",
+   "company": "The Volunteers AT Wakemed Raleigh Campus",
+   "role": "Nurse Aide I",
+   "location": "Raleigh +2"
+  },
+  "4f51d3a784d91ce61a3cf3cb3323dc60": {
+   "id": "4f51d3a784d91ce61a3cf3cb3323dc60",
+   "company": "The Volunteers AT Wakemed Raleigh Campus",
+   "role": "Registered Nurse (rn) - 5a Medical Intermediate Care",
+   "location": "Raleigh"
+  },
+  "63ba2a7d131b5b31535874cdba2d6c9a": {
+   "id": "63ba2a7d131b5b31535874cdba2d6c9a",
+   "company": "Addisonkenway",
+   "role": "Physical Therapist Near Boiling Springs, Pennsylvania",
+   "location": "New York"
+  },
+  "5cabf7a38f9906fdb5638720cbd4da52": {
+   "id": "5cabf7a38f9906fdb5638720cbd4da52",
+   "company": "Addisonkenway",
+   "role": "Physical Therapist Near Glassboro, New Jersey",
+   "location": "Philadelphia"
+  },
+  "36180a6a1ee27983bfe5edee1af2b623": {
+   "id": "36180a6a1ee27983bfe5edee1af2b623",
+   "company": "Albertsons Companies",
+   "role": "Pharmacy Technician",
+   "location": "Rehoboth Beach"
+  },
+  "631781b40e9257cba963bb80ee5c007f": {
+   "id": "631781b40e9257cba963bb80ee5c007f",
+   "company": "Medasource",
+   "role": "FSIR (Core Lab)",
+   "location": "Indianapolis"
+  },
+  "ebdb1588f0b929932e16272a7846ef51": {
+   "id": "ebdb1588f0b929932e16272a7846ef51",
+   "company": "Kaiser Permanente",
+   "role": "Technician, Pharmacy",
+   "location": "Technician"
+  },
+  "561c3d99f47d270947f6629f09356452": {
+   "id": "561c3d99f47d270947f6629f09356452",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Health Care Aide, Medicine Expansion",
+   "location": "Selkirk"
+  },
+  "4a9185554175724413f50dcfccfe872e": {
+   "id": "4a9185554175724413f50dcfccfe872e",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Nurse Ii",
+   "location": "McCreary"
+  },
+  "93a17d08db990d078c7586b1eeec8ca9": {
+   "id": "93a17d08db990d078c7586b1eeec8ca9",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Home Care Attendant",
+   "location": "Selkirk"
+  },
+  "bbe7511de909d5d132ececb6648bd47c": {
+   "id": "bbe7511de909d5d132ececb6648bd47c",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Health Care Aide",
+   "location": "Teulon"
+  },
+  "98fda610203650037a0c9b3f5914e15c": {
+   "id": "98fda610203650037a0c9b3f5914e15c",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Home Care Attendant-aide - Soins À Domicile",
+   "location": "Vita"
+  },
+  "98b08ecdebc74431be9661e9940f2fd1": {
+   "id": "98b08ecdebc74431be9661e9940f2fd1",
+   "company": "Winnipeg Regional Health Authority",
+   "role": "Home Care Attendant- Repost",
+   "location": "Steinbach"
+  },
+  "d81a1b63ab046971a774a6442bc4077c": {
+   "id": "d81a1b63ab046971a774a6442bc4077c",
+   "company": "BILH (Beth Israel Lahey Health)",
+   "role": "Nurse Resident 7 Central Medical Surgical Ortho Neurosurgery Trauma 36 Nights",
+   "location": "Lahey Clinic"
+  },
+  "504358ee791311e9949db47c90493f52": {
+   "id": "504358ee791311e9949db47c90493f52",
+   "company": "Vanderbilt University Medical Center",
+   "role": "Registered Nurse - Belle Meade Cancer Infusion Clinic",
+   "location": "Nashville"
+  },
+  "84cdde3f6082332a045772140951d4af": {
+   "id": "84cdde3f6082332a045772140951d4af",
+   "company": "Vanderbilt University Medical Center",
+   "role": "Medical Assistant - Ear, Nose & Throat Clinic - Lebanon",
+   "location": "Nashville"
+  },
+  "9ffa1410db45575a376bb5ec364d50d6": {
+   "id": "9ffa1410db45575a376bb5ec364d50d6",
+   "company": "AccentCare",
+   "role": "Hospice Visit Physician (inpatient)",
+   "location": "Memorial Regional Hospital South +1"
+  },
+  "1a17eb7083e1c29cc818431e70097d1b": {
+   "id": "1a17eb7083e1c29cc818431e70097d1b",
+   "company": "Harris Teeter",
+   "role": "Part Time Pharmacy Certified Technician",
+   "location": "Baltimore +2"
+  },
+  "3966fd673bb51d71ae9caa51fa878604": {
+   "id": "3966fd673bb51d71ae9caa51fa878604",
+   "company": "Highmark Health",
+   "role": "Medical Assistant - Ahn Urology - Erie - Full Time",
+   "location": "Erie"
+  },
+  "e9958dcb4cfb3a090b1c24032837c1e8": {
+   "id": "e9958dcb4cfb3a090b1c24032837c1e8",
+   "company": "Riversiderma",
+   "role": "Registered Nurse Overflow Unit (4 South) Part-time-nights",
+   "location": "Virginia Beach"
+  },
+  "8e87617ffda20e06bdfda23aaba03d77": {
+   "id": "8e87617ffda20e06bdfda23aaba03d77",
+   "company": "Riversiderma",
+   "role": "Registered Nurse Overflow Unit (4 South) Part Time-days",
+   "location": "Virginia Beach"
+  },
+  "ba417bb7697e9711990aa82ab7d8487e": {
+   "id": "ba417bb7697e9711990aa82ab7d8487e",
+   "company": "GHR Healthcare",
+   "role": "Pulmonary / Physician / 1-Week Travel Contract – Hickory, NC",
+   "location": "Charlotte"
+  },
+  "dcd52b326800824e1a6ecf25945d00ab": {
+   "id": "dcd52b326800824e1a6ecf25945d00ab",
+   "company": "Wellstar",
+   "role": "Rn Critical Care (icu) - Fulltime - Nights - W.e.s.t. Float Team - Mcg Augusta & Columbia County",
+   "location": "Wichita"
+  },
+  "26a28f9b112c2b044232284b91ed7814": {
+   "id": "26a28f9b112c2b044232284b91ed7814",
+   "company": "American Red Cross Training Services",
+   "role": "Registered Nurse Specialist - Detroit",
+   "location": "Detroit"
+  },
+  "aa5267e7bb667e0da88941c021dfe679": {
+   "id": "aa5267e7bb667e0da88941c021dfe679",
+   "company": "University of Rochester",
+   "role": "Seiu Patient Care Technician",
+   "location": "Strong Memorial Hospital"
+  },
+  "950db6635bfcbf3930ff11c1062ea4dc": {
+   "id": "950db6635bfcbf3930ff11c1062ea4dc",
+   "company": "Sanctuary Housing Association",
+   "role": "Care And Support Assistant",
+   "location": "Swindon"
+  },
+  "f3a3cb824fb3c74628d1b8e5a7832370": {
+   "id": "f3a3cb824fb3c74628d1b8e5a7832370",
+   "company": "Hy-Vee",
+   "role": "Registered Pharmacist- Hourly",
+   "location": "Kansas City #1"
+  },
+  "aaa2672c6285364ef793cd0a339ba8ee": {
+   "id": "aaa2672c6285364ef793cd0a339ba8ee",
+   "company": "Hy-Vee",
+   "role": "Pharmacy Technician, Non-certified",
+   "location": "Kansas City"
+  },
+  "f19c141b7ea5a505f2bc6ffd960cd79d": {
+   "id": "f19c141b7ea5a505f2bc6ffd960cd79d",
+   "company": "Bethesdahealthgroup",
+   "role": "Registered Nurse (rn) Rehab Nurse │ Full-time │6:30pm - 7am",
+   "location": "St Louis"
+  },
+  "5e994725bdac4905713408cb8ecee1d1": {
+   "id": "5e994725bdac4905713408cb8ecee1d1",
+   "company": "Signify Health",
+   "role": "In-home Physician Per Diem - Mount Vernon",
+   "location": "New York"
+  },
+  "be5fb4729f93478392d514ab6860e2a6": {
+   "id": "be5fb4729f93478392d514ab6860e2a6",
+   "company": "Signify Health",
+   "role": "In-home Physician Full Time -seattle",
+   "location": "Seattle"
+  },
+  "525c5d6a54710468cd1407506640f48f": {
+   "id": "525c5d6a54710468cd1407506640f48f",
+   "company": "Signify Health",
+   "role": "In-home Physician Part Time -seattle",
+   "location": "Seattle"
+  },
+  "f66f595973a7cdcb81e8ba4e4b3af3c2": {
+   "id": "f66f595973a7cdcb81e8ba4e4b3af3c2",
+   "company": "Signify Health",
+   "role": "In-home Physician Per Diem - Bremerton",
+   "location": "Seattle"
+  },
+  "70c800696f1fe33010eb973fa29eca27": {
+   "id": "70c800696f1fe33010eb973fa29eca27",
+   "company": "Signify Health",
+   "role": "In-home Physician Part Time - Okanogan",
+   "location": "Okanogan +1"
+  },
+  "62d1304f0c5bd3898b06fc05ae3f3d5d": {
+   "id": "62d1304f0c5bd3898b06fc05ae3f3d5d",
+   "company": "Signify Health",
+   "role": "In-home Physician Part Time -wenatchee",
+   "location": "Wenatchee +1"
+  },
+  "4efd67c52d963eaed12ed415a8f84dd7": {
+   "id": "4efd67c52d963eaed12ed415a8f84dd7",
+   "company": "Signify Health",
+   "role": "In-home Physician Per Diem -okanogan",
+   "location": "Okanogan"
+  },
+  "7346147efe64d2a2fb26bab0831ce3a1": {
+   "id": "7346147efe64d2a2fb26bab0831ce3a1",
+   "company": "Johns Hopkins Health System at Howard County Medical Center",
+   "role": "New Grad Rn - Observation (west Annex) Days (hcmc)",
+   "location": "Columbia"
+  },
+  "2e5eae6f0b71c063642489ed3adef390": {
+   "id": "2e5eae6f0b71c063642489ed3adef390",
+   "company": "Johns Hopkins Health System",
+   "role": "New Grad Rn - Observation (west Annex) Nights (hcmc)",
+   "location": "Columbia"
+  },
+  "73dc098000be95820a830a07a2f404a9": {
+   "id": "73dc098000be95820a830a07a2f404a9",
+   "company": "Johns Hopkins Health Plans",
+   "role": "Pharmacist Prn",
+   "location": "United States"
+  },
   "6a38f08ae4b78c3e24ecaac133bc1a75": {
    "id": "6a38f08ae4b78c3e24ecaac133bc1a75",
    "company": "Walmart",
    "role": "Pharmacy Technician",
    "location": "Joplin"
+  },
+  "a3ff8f35cb1cc6a4f46ed0600495d2fa": {
+   "id": "a3ff8f35cb1cc6a4f46ed0600495d2fa",
+   "company": "Trexon",
+   "role": "Testing Technician",
+   "location": "Boston"
   },
   "4ce67a543c875f4635a7fba4f09b6688": {
    "id": "4ce67a543c875f4635a7fba4f09b6688",
@@ -4945,12 +5173,6 @@
    "company": "Kaiser Permanente",
    "role": "Rn, Inpatient, Ofn",
    "location": "Portland"
-  },
-  "631781b40e9257cba963bb80ee5c007f": {
-   "id": "631781b40e9257cba963bb80ee5c007f",
-   "company": "Medasource",
-   "role": "FSIR (Core Lab)",
-   "location": "Indianapolis"
   },
   "6effcba0b8a58dc40f6474d6cd3c8ea7": {
    "id": "6effcba0b8a58dc40f6474d6cd3c8ea7",
@@ -5126,245 +5348,89 @@
    "role": "Medical Assistant (ma) / Cardiovascular Surgery / Full Time",
    "location": "Springfield"
   },
-  "93d0f4816fb8367d9393ecb28ad0bf52": {
-   "id": "93d0f4816fb8367d9393ecb28ad0bf52",
-   "company": "PACS Group",
-   "role": "Physical Therapist",
+  "ffd2cb06be9b853396305ea467e7b03d": {
+   "id": "ffd2cb06be9b853396305ea467e7b03d",
+   "company": "CBRE Group",
+   "role": "Data Center Maintenance Shift Technician",
+   "location": "Unknown"
+  },
+  "057d9c6fab8d7cecb39fc8c954ebccac": {
+   "id": "057d9c6fab8d7cecb39fc8c954ebccac",
+   "company": "CBRE Group",
+   "role": "Mobile Technccq Technicien(ne) En Entretien De Bâtiments /ccq Building Maintenance Technicianician",
+   "location": "Kansas City"
+  },
+  "2c53f6aa183a1c2316470efaf52434a4": {
+   "id": "2c53f6aa183a1c2316470efaf52434a4",
+   "company": "Newell Brands",
+   "role": "Automation Maintenance Technician 1st Shift - Jackson, Mo",
+   "location": "Philadelphia"
+  },
+  "1d63b87a1786a2bc54d7af20183d27f7": {
+   "id": "1d63b87a1786a2bc54d7af20183d27f7",
+   "company": "UGI",
+   "role": "Service Technician",
+   "location": "Ft Lauderdale"
+  },
+  "4136bd7c26d872432d71dd2a5a089ebc": {
+   "id": "4136bd7c26d872432d71dd2a5a089ebc",
+   "company": "McDonald's USA (McHire)",
+   "role": "Maintenance",
    "location": "Dallas"
   },
-  "9e7db36e192a00cbb30be8a65d0abab8": {
-   "id": "9e7db36e192a00cbb30be8a65d0abab8",
-   "company": "PACS Group",
-   "role": "Restorative Nursing Aide",
-   "location": "Easley"
+  "1969b86468009664fffbcded69b238df": {
+   "id": "1969b86468009664fffbcded69b238df",
+   "company": "Mecalux SA",
+   "role": "Job Title: Técnico/a De Automatización Postventa",
+   "location": "Unknown +1"
   },
-  "94b3c7e2080edb35238379f99626e7c0": {
-   "id": "94b3c7e2080edb35238379f99626e7c0",
-   "company": "Allegheny Health Network",
-   "role": "Department Of Neurosurgery - Physician, Pain Management",
-   "location": "Erie"
+  "e64dbb7befd9ccdef1de784cc8df14f4": {
+   "id": "e64dbb7befd9ccdef1de784cc8df14f4",
+   "company": "CBRE Group",
+   "role": "Ccq Technicien(ne) En Entretien De Bâtiments /ccq Building Maintenance Technician",
+   "location": "United States"
   },
-  "fcfb97cd52c2bee1b851cd50e733f654": {
-   "id": "fcfb97cd52c2bee1b851cd50e733f654",
-   "company": "Allegheny Health Network",
-   "role": "Department Of Neurosurgery, Physician - Spine Neurosurgeon",
-   "location": "Erie"
+  "5cb2ebf473ed3338e0dbfb024d8b33cf": {
+   "id": "5cb2ebf473ed3338e0dbfb024d8b33cf",
+   "company": "NEC Corporation",
+   "role": "客服工程師i",
+   "location": "United States"
   },
-  "ff35cf2d8ef0d70e883c80e7cc20a371": {
-   "id": "ff35cf2d8ef0d70e883c80e7cc20a371",
-   "company": "GHR Healthcare",
-   "role": "Registered Nurse - Med/Surg Tele / 13-Week Local RN Contract – Bridgeport, WV",
-   "location": "Bridgeport"
-  },
-  "9ec470dc950bebfffa795bf8ba7a0231": {
-   "id": "9ec470dc950bebfffa795bf8ba7a0231",
-   "company": "GHR Healthcare",
-   "role": "Oncology / Physician / 13-Week Travel Contract – Grove City, OH",
-   "location": "Columbus"
-  },
-  "56d46627861b3952854bb257ef62d007": {
-   "id": "56d46627861b3952854bb257ef62d007",
-   "company": "Brown University Health",
-   "role": "Registered Nurse Respiratory Intermediate Care",
-   "location": "Providence"
-  },
-  "6a02cc58ae7f7da105e2a326a295b1b9": {
-   "id": "6a02cc58ae7f7da105e2a326a295b1b9",
-   "company": "Brown University Health",
-   "role": "Registered Nurse Neuro Critical Care",
-   "location": "Providence"
-  },
-  "e4df9b98fdb1110391011a2d7975ee20": {
-   "id": "e4df9b98fdb1110391011a2d7975ee20",
-   "company": "Brown University Health",
-   "role": "Registered Nurse I Pd",
-   "location": "Providence"
-  },
-  "fa11fe92c8a45ab77e2a758d1318fc62": {
-   "id": "fa11fe92c8a45ab77e2a758d1318fc62",
-   "company": "Brown University Health",
-   "role": "Registered Nurse I",
-   "location": "Providence"
-  },
-  "edee6df8dc22e836a0e5455370bd63e1": {
-   "id": "edee6df8dc22e836a0e5455370bd63e1",
-   "company": "Brown University Health",
-   "role": "Registered Nurse Endoscopy Asc East Providence",
-   "location": "Providence"
-  },
-  "87a56264c3d862e2e44f479be5f3a06c": {
-   "id": "87a56264c3d862e2e44f479be5f3a06c",
-   "company": "Brown University Health",
-   "role": "Ed Bh Rn",
-   "location": "Providence"
-  },
-  "0fdc4753c5e32d5daa71cf49aa20b694": {
-   "id": "0fdc4753c5e32d5daa71cf49aa20b694",
-   "company": "Brown University Health",
-   "role": "Pharmacy Technician, Inpatient",
-   "location": "Rhode Island Hospital"
-  },
-  "ca2c5da56fed7f8d0f59b9534e256333": {
-   "id": "ca2c5da56fed7f8d0f59b9534e256333",
-   "company": "Banner Medical Group",
-   "role": "Registered Nurse Rn General Pcu",
-   "location": "Phoenix"
-  },
-  "fda9dce3597fdcd438296473c0935fa2": {
-   "id": "fda9dce3597fdcd438296473c0935fa2",
-   "company": "Cleveland Clinic Abu Dhabi",
-   "role": "Prn Rn – Pediatric Icu",
-   "location": "Cleveland"
-  },
-  "4ca7c653675c6097f49fd9a35b714378": {
-   "id": "4ca7c653675c6097f49fd9a35b714378",
-   "company": "Cleveland Clinic Abu Dhabi",
-   "role": "Medical Assistant - Pulmonary Clinic",
-   "location": "Port St Lucie"
-  },
-  "93056546832fd8a558696be2c09dd75d": {
-   "id": "93056546832fd8a558696be2c09dd75d",
-   "company": "Cleveland Clinic Abu Dhabi",
-   "role": "Medical Assistant - Primary Care",
-   "location": "Port St Lucie"
-  },
-  "3704cf74c4e18ce921ddeab3854b6e98": {
-   "id": "3704cf74c4e18ce921ddeab3854b6e98",
-   "company": "Cleveland Clinic Abu Dhabi",
-   "role": "Medical Assistant - Neurosurgery Practice",
-   "location": "Port St Lucie"
-  },
-  "f4f7da20fd097384b36fbc36601e73b9": {
-   "id": "f4f7da20fd097384b36fbc36601e73b9",
-   "company": "Cleveland Clinic Abu Dhabi",
-   "role": "Medical Assistant - Ambulatory Ob/gyn Practice",
-   "location": "Port St Lucie"
-  },
-  "e9f2634d93516f844068811218095b4c": {
-   "id": "e9f2634d93516f844068811218095b4c",
-   "company": "Cleveland Clinic Abu Dhabi",
-   "role": "Clinical Technician - Telemetry",
-   "location": "Martin Hospital South"
-  },
-  "ec33084a3fdf5ff68f9ca99a619c0109": {
-   "id": "ec33084a3fdf5ff68f9ca99a619c0109",
-   "company": "MultiCare Good Samaritan Emergency",
-   "role": "Rn Pcu",
-   "location": "Cincinnati"
-  },
-  "6ab0f2ca0abedcfa1b476d1752ee43b1": {
-   "id": "6ab0f2ca0abedcfa1b476d1752ee43b1",
-   "company": "Navos",
-   "role": "Rn",
-   "location": "Olympia"
-  },
-  "bf13373b8f8afc6d71f1719def5199af": {
-   "id": "bf13373b8f8afc6d71f1719def5199af",
-   "company": "MultiCare Good Samaritan Emergency",
-   "role": "Registered Nurse (rn) - Family Birth Center",
-   "location": "Seattle"
-  },
-  "654a6f5f486d2abc174cc68f1247b4b6": {
-   "id": "654a6f5f486d2abc174cc68f1247b4b6",
-   "company": "MultiCare Good Samaritan Emergency",
-   "role": "Rn",
-   "location": "Seattle"
-  },
-  "adb5e42fed95a753e7d256524d374c6f": {
-   "id": "adb5e42fed95a753e7d256524d374c6f",
-   "company": "MultiCare Good Samaritan Emergency",
-   "role": "Registered Nurse (rn) - Birth Center",
-   "location": "Seattle"
-  },
-  "0079ac0c8fe9fb74d46da7e43a0bbe32": {
-   "id": "0079ac0c8fe9fb74d46da7e43a0bbe32",
-   "company": "MultiCare Good Samaritan Hospital",
-   "role": "Registered Nurse (rn) - Emergency Department - Good Samaritan",
-   "location": "Seattle"
-  },
-  "ff996422d1537c3b5b8ef377bf9dac22": {
-   "id": "ff996422d1537c3b5b8ef377bf9dac22",
-   "company": "MultiCare Good Samaritan Emergency",
-   "role": "Rn - Float Pool",
-   "location": "Seattle"
-  },
-  "4846775fffad6ced70d8cd11cf5334f5": {
-   "id": "4846775fffad6ced70d8cd11cf5334f5",
-   "company": "Mary Bridge Children’s Hospital & Health Network",
-   "role": "Medical Assistant Float - Pediatric Clinics",
-   "location": "Seattle"
-  },
-  "8ab5ebf02c57dea03917c1dc1829e1fc": {
-   "id": "8ab5ebf02c57dea03917c1dc1829e1fc",
-   "company": "MultiCare Good Samaritan Emergency",
-   "role": "Phlebotomist-patient Services Representative",
-   "location": "Seattle"
-  },
-  "42c9c5acc3959abe202b69f33f8a16a9": {
-   "id": "42c9c5acc3959abe202b69f33f8a16a9",
-   "company": "Allina Health System",
-   "role": "Rn General Medicine",
-   "location": "Bloomington"
-  },
-  "2ec5fba4b3f129c585ad5b8d39d00df8": {
-   "id": "2ec5fba4b3f129c585ad5b8d39d00df8",
-   "company": "BHS (Baptist Health System)",
-   "role": "Medical Assistant Behavioral Health",
+  "520717e80929978caa6db0a8778e7192": {
+   "id": "520717e80929978caa6db0a8778e7192",
+   "company": "Jaguar Cars Ltd",
+   "role": "Field Service Action & Critical Concern Coordinator",
    "location": "New York"
   },
-  "20547399bdfa0e8d4a9ad78f1bafba65": {
-   "id": "20547399bdfa0e8d4a9ad78f1bafba65",
-   "company": "BHS (Baptist Health System)",
-   "role": "Medical Assistant Family Practice",
-   "location": "New York"
+  "c9c6fcaecf2b6417a857bb2e93233d5f": {
+   "id": "c9c6fcaecf2b6417a857bb2e93233d5f",
+   "company": "SLB (Schlumberger)",
+   "role": "Mechanical Technician",
+   "location": "Austin"
   },
-  "fd41667deaa045293ef010f1dd252aed": {
-   "id": "fd41667deaa045293ef010f1dd252aed",
-   "company": "Geisinger Health",
-   "role": "Rn - Registered Nurse - Advanced Acute Care Medical",
-   "location": "Concord"
+  "0adfec74ee1ab47703086bb9222c8a9a": {
+   "id": "0adfec74ee1ab47703086bb9222c8a9a",
+   "company": "SLB (Schlumberger)",
+   "role": "Field Specialist Trainee",
+   "location": "Georgetown"
   },
-  "d3d76d54c9140c1ab4b477ec66e91fe6": {
-   "id": "d3d76d54c9140c1ab4b477ec66e91fe6",
-   "company": "Harris Teeter",
-   "role": "Part Time Pharmacy Technician",
-   "location": "Charlotte"
+  "607b990858bfc9c49829d61df529fe99": {
+   "id": "607b990858bfc9c49829d61df529fe99",
+   "company": "TJX Australia (TK Maxx)",
+   "role": "Early Morning Maintenance Associate (janitorial)",
+   "location": "Washington D C"
   },
-  "7c13eac387d30be61ca14f95678cf7e1": {
-   "id": "7c13eac387d30be61ca14f95678cf7e1",
-   "company": "Christiana Care Home Health And Community Services Inc",
-   "role": "Registered Nurse (rn) - Ortho Neuro Trauma - Overnights - $20,000 Sign-on!",
-   "location": "New York"
+  "e12df7da01ea5bacfa266dc1b4f7ec42": {
+   "id": "e12df7da01ea5bacfa266dc1b4f7ec42",
+   "company": "UCLA Health",
+   "role": "Central Service Tech Ii",
+   "location": "Los Angeles"
   },
-  "40822733fe1cc8437422d8c8b9b4f825": {
-   "id": "40822733fe1cc8437422d8c8b9b4f825",
-   "company": "Denver Health",
-   "role": "Registered Nurse (rn) - Psychiatric Emergency Services (pes) - Prn",
-   "location": "Denver"
-  },
-  "05cac5553477e3b6c69c33e9f7c5f74a": {
-   "id": "05cac5553477e3b6c69c33e9f7c5f74a",
-   "company": "Denver Health",
-   "role": "Registered Nurse (rn) - Oasis/transitional Care Unit - Part-time - Nights",
-   "location": "Denver"
-  },
-  "c4db5effd9e735b8d39afb1df3d8c1eb": {
-   "id": "c4db5effd9e735b8d39afb1df3d8c1eb",
-   "company": "Denver Health",
-   "role": "Registered Nurse (rn) - Surgical Icu (sicu) - Nights",
-   "location": "Denver"
-  },
-  "ecfe49709008d44e37d0f6b95ba9fa26": {
-   "id": "ecfe49709008d44e37d0f6b95ba9fa26",
-   "company": "Denver Health",
-   "role": "Registered Nurse (rn) - Oasis/transitional Care Unit",
-   "location": "Denver"
-  },
-  "f2359d8b065fd3e0a14e18d1c6d67675": {
-   "id": "f2359d8b065fd3e0a14e18d1c6d67675",
-   "company": "Phelps Health",
-   "role": "Medical Assistant - St. James Clinic / Part-time, Day Shift, Dual-posting",
-   "location": "Bridgeport"
+  "de44a47f22d0ae14b7242b66de135e3b": {
+   "id": "de44a47f22d0ae14b7242b66de135e3b",
+   "company": "Malone Solutions",
+   "role": "Manufacturing Maintenance Technician",
+   "location": "Charleston"
   },
   "82931d083cf7399973c72993da29f923": {
    "id": "82931d083cf7399973c72993da29f923",
@@ -5372,23 +5438,17 @@
    "role": "Maintenance Technician - San Jose, Ca",
    "location": "San Jose"
   },
-  "3accf08eff679d8f420c5165bbeb732f": {
-   "id": "3accf08eff679d8f420c5165bbeb732f",
-   "company": "CBRE Group",
-   "role": "Ccq Technicien(ne) En Entretien De Bâtiments /ccq Building Maintenance Technician",
-   "location": "United States"
+  "0cc82dd4f9397f63d94937ceb084b2a0": {
+   "id": "0cc82dd4f9397f63d94937ceb084b2a0",
+   "company": "Amazon",
+   "role": "ID-Install Technician",
+   "location": "New Florence"
   },
   "ca2d94998f614507b8bc1d065207814e": {
    "id": "ca2d94998f614507b8bc1d065207814e",
    "company": "Bachoco Corporativo",
    "role": "Maintenance Technician - 2nd Shift - Fort Smith, Ar (10401059) (124)",
    "location": "Fort Smith"
-  },
-  "ef5ab19c200fc78d4d0fb0cf1d28c5aa": {
-   "id": "ef5ab19c200fc78d4d0fb0cf1d28c5aa",
-   "company": "McDonald's USA (McHire)",
-   "role": "Maintenance",
-   "location": "Milwaukee"
   },
   "816e938e63b4e8a48e927f6fc6f316ff": {
    "id": "816e938e63b4e8a48e927f6fc6f316ff",
@@ -5618,12 +5678,6 @@
    "role": "Technician",
    "location": "Muara Teweh"
   },
-  "de44a47f22d0ae14b7242b66de135e3b": {
-   "id": "de44a47f22d0ae14b7242b66de135e3b",
-   "company": "Malone Solutions",
-   "role": "Manufacturing Maintenance Technician",
-   "location": "Charleston"
-  },
   "a1110c37039ced00eb640503e7832383": {
    "id": "a1110c37039ced00eb640503e7832383",
    "company": "lactalisexperience",
@@ -5732,6 +5786,12 @@
    "role": "Maintenance Mechanic I",
    "location": "San Francisco"
   },
+  "e6d8f13c9279c9e64079d1ce4311edff": {
+   "id": "e6d8f13c9279c9e64079d1ce4311edff",
+   "company": "Sagewood Senior Living",
+   "role": "Maintenance Mechanic I",
+   "location": "San Francisco"
+  },
   "bf151fdc27d41b8381b163115681067b": {
    "id": "bf151fdc27d41b8381b163115681067b",
    "company": "Goodwin Recruiting",
@@ -5768,89 +5828,437 @@
    "role": "Service Technician I - Rio Hondo, Tx",
    "location": "Rio Hondo"
   },
-  "2997fd507f2d68206a9426d9a302daa5": {
-   "id": "2997fd507f2d68206a9426d9a302daa5",
-   "company": "Nordex SE",
-   "role": "Service Technician I - Dodge City, Ks",
-   "location": "Dodge City"
-  },
-  "8cc88233593700f3ac7cbeaf17ed8531": {
-   "id": "8cc88233593700f3ac7cbeaf17ed8531",
-   "company": "Nordex SE",
-   "role": "Technicien De Maintenance Préventive, Romilly-sur-seine, Aube (10)",
-   "location": "Romilly"
-  },
-  "b1cc57f5a3db1bc5b40f2120c75a9b73": {
-   "id": "b1cc57f5a3db1bc5b40f2120c75a9b73",
-   "company": "Lockheed Martin",
-   "role": "Field Technician Specialist",
-   "location": "Bath"
-  },
-  "d6d674ea3742b5d9d41fa43ce0ded779": {
-   "id": "d6d674ea3742b5d9d41fa43ce0ded779",
-   "company": "City of Arlington",
-   "role": "Line Service Technician-6",
-   "location": "Dallas"
-  },
-  "c423ce78df04877145317897904b5bb5": {
-   "id": "c423ce78df04877145317897904b5bb5",
-   "company": "Nucor",
-   "role": "Maintenance Technician-nrf-phoenix",
-   "location": "Phoenix"
-  },
-  "e2874a5d327ea586be108cf952d5f0f7": {
-   "id": "e2874a5d327ea586be108cf952d5f0f7",
-   "company": "Compass Group",
-   "role": "Service Technician (full Time)",
-   "location": "Miami"
-  },
-  "ac2007fa825a336a80c106059214a265": {
-   "id": "ac2007fa825a336a80c106059214a265",
-   "company": "Culligan, The WaterProfessionals",
-   "role": "Service Technician",
-   "location": "Red Deer"
-  },
-  "75f04e6ef9d3ef59d3a80ce5bca5fb73": {
-   "id": "75f04e6ef9d3ef59d3a80ce5bca5fb73",
-   "company": "ABB Ltd",
-   "role": "Монтажник, Електрически Елементи",
-   "location": "Stryama"
-  },
-  "76b7006bd8e128fedc4f1f63106fab09": {
-   "id": "76b7006bd8e128fedc4f1f63106fab09",
-   "company": "Rio Tinto",
-   "role": "Technician Hot Metals Maintenance",
-   "location": "Salt Lake City"
-  },
-  "8df4d53f5eb42867616f6ff26d9796b8": {
-   "id": "8df4d53f5eb42867616f6ff26d9796b8",
-   "company": "Cintas Canada",
-   "role": "Installation Services Technician",
-   "location": "Miami"
-  },
-  "b641b64e83ce67d59bac60074d9c7f61": {
-   "id": "b641b64e83ce67d59bac60074d9c7f61",
-   "company": "MacAllister Machinery Co., Inc.",
-   "role": "Service Utility Tech 2",
-   "location": "Novi +2"
-  },
-  "c495841babb5707cb174e4f7527aaee3": {
-   "id": "c495841babb5707cb174e4f7527aaee3",
-   "company": "Halliburton",
-   "role": "Svc Supv I-slickline",
-   "location": "United States"
-  },
-  "dbcd8136e48829d7239effc37421cd1f": {
-   "id": "dbcd8136e48829d7239effc37421cd1f",
-   "company": "Halliburton",
-   "role": "Fld Svc Rep-drilling Fluids Ii",
-   "location": "Unknown +2"
-  },
-  "739c91b1ec4c0cb74542b00dc3b91b36": {
-   "id": "739c91b1ec4c0cb74542b00dc3b91b36",
+  "f056c8c5721c065cb2e870c38f43ec5e": {
+   "id": "f056c8c5721c065cb2e870c38f43ec5e",
    "company": "Walmart",
    "role": "Pharmacy Sales Associate",
-   "location": "Brady"
+   "location": "Cleveland"
+  },
+  "e701ac03c53ee13efa47452d9cb64e8d": {
+   "id": "e701ac03c53ee13efa47452d9cb64e8d",
+   "company": "Walmart",
+   "role": "Home Team Associate",
+   "location": "Bozeman"
+  },
+  "189b1c48625db8c3e16d8d76ccac1f8f": {
+   "id": "189b1c48625db8c3e16d8d76ccac1f8f",
+   "company": "Ulta Beauty",
+   "role": "Seasonal Beauty Advisor",
+   "location": "Maple Tree Place"
+  },
+  "042abeb33a47bdc79534bf033f90cd8b": {
+   "id": "042abeb33a47bdc79534bf033f90cd8b",
+   "company": "Iceland Foods",
+   "role": "Retail Assistant",
+   "location": "Botley"
+  },
+  "e68274a6f456c32de418594b57438d5c": {
+   "id": "e68274a6f456c32de418594b57438d5c",
+   "company": "United States Postal Service",
+   "role": "Florida - Pse Sales & Svcs/distribution Associate kis-celebration Sta - 2026-11-27",
+   "location": "Orlando"
+  },
+  "ce203d0b12bf57b4cd16da9a54f7e53e": {
+   "id": "ce203d0b12bf57b4cd16da9a54f7e53e",
+   "company": "Decathlon S.A",
+   "role": "Full-time Customer Service Sport Advisor (sales Assistant)",
+   "location": "Middlebrook"
+  },
+  "58b4342709fa09662a97e81c6078703a": {
+   "id": "58b4342709fa09662a97e81c6078703a",
+   "company": "Newell Brands",
+   "role": "Yankee Candle-retail Seasonal Sales Associate - Queenstown, Md",
+   "location": "Queenstown"
+  },
+  "860973ded9c52338924e91e95706f19d": {
+   "id": "860973ded9c52338924e91e95706f19d",
+   "company": "Lidl Ltd",
+   "role": "Świąteczne Wsparcie Sklepu (umowa Zlecenie)",
+   "location": "United States"
+  },
+  "e80ce9ce11402c6b026b7a3e5bb5e258": {
+   "id": "e80ce9ce11402c6b026b7a3e5bb5e258",
+   "company": "Lowes Companies Inc",
+   "role": "Full Time - Sales Associate - Building Materials - Day",
+   "location": "Fairfield"
+  },
+  "f07457bfec94512c21e93dc39a4a256f": {
+   "id": "f07457bfec94512c21e93dc39a4a256f",
+   "company": "Lowes Companies Inc",
+   "role": "Full Time - Sales Associate - Paint - Opening",
+   "location": "Sinking Spring"
+  },
+  "859b4ce11de33c45df747f2ff869c29b": {
+   "id": "859b4ce11de33c45df747f2ff869c29b",
+   "company": "Lowes Companies Inc",
+   "role": "Full Time - Merchandising Service Associate - Day",
+   "location": "Ocala"
+  },
+  "b4e3b68b1cd7be5a8970596b4d225093": {
+   "id": "b4e3b68b1cd7be5a8970596b4d225093",
+   "company": "TJX Companies",
+   "role": "Sales Associate",
+   "location": "Baltimore"
+  },
+  "4e0d7f84c8be811e05f3f71022062d52": {
+   "id": "4e0d7f84c8be811e05f3f71022062d52",
+   "company": "CBRE Group",
+   "role": "Sales Associate",
+   "location": "Kansas City"
+  },
+  "f14b9270153306ab69201047e63266eb": {
+   "id": "f14b9270153306ab69201047e63266eb",
+   "company": "Luxottica",
+   "role": "Sales Associate",
+   "location": "Cincinnati"
+  },
+  "b74d50d99bee327dc75ecbab55e2e9b6": {
+   "id": "b74d50d99bee327dc75ecbab55e2e9b6",
+   "company": "Luxottica Retail Australia Pty Ltd",
+   "role": "Sales Associate",
+   "location": "Temecula"
+  },
+  "54074e2cba782f7025c9c39f0330aa2c": {
+   "id": "54074e2cba782f7025c9c39f0330aa2c",
+   "company": "Sephora USA Inc",
+   "role": "Beauty Advisor - Full Time",
+   "location": "Lake Buena Vista"
+  },
+  "c724f3904887c8a63ba4a41770999d8b": {
+   "id": "c724f3904887c8a63ba4a41770999d8b",
+   "company": "Ao Ds",
+   "role": "Work From Home - Part-time Client Experience Associate",
+   "location": "Kenosha +2"
+  },
+  "2c24ad8234699a35ded69281107d957f": {
+   "id": "2c24ad8234699a35ded69281107d957f",
+   "company": "Ao Ds",
+   "role": "Fully Remote - Client Relations Associate",
+   "location": "Bartlett +2"
+  },
+  "a94430342fdc75d93e57bbb5002c50f1": {
+   "id": "a94430342fdc75d93e57bbb5002c50f1",
+   "company": "Ao Ds",
+   "role": "Remote - Client Experience Associate",
+   "location": "Huron +2"
+  },
+  "74e01567ec3e9d346b13b9278be054b6": {
+   "id": "74e01567ec3e9d346b13b9278be054b6",
+   "company": "Ao Ds",
+   "role": "Remote - Client Relations Associate",
+   "location": "Mount Pleasant"
+  },
+  "8e71c06896e2d96062de9e36b9da1379": {
+   "id": "8e71c06896e2d96062de9e36b9da1379",
+   "company": "Ao Ds",
+   "role": "Work From Home - Client Relations Associate",
+   "location": "Elyria +2"
+  },
+  "6d990e6b95b9774da03c8de3ad156530": {
+   "id": "6d990e6b95b9774da03c8de3ad156530",
+   "company": "Ao Ds",
+   "role": "Work From Home Client Retention Associate",
+   "location": "Philadelphia"
+  },
+  "adf85abc0a386cd3455900446c85cb32": {
+   "id": "adf85abc0a386cd3455900446c85cb32",
+   "company": "Ao Ds",
+   "role": "At-home Client Enrollment Associate",
+   "location": "New York"
+  },
+  "9c09a3823fd46d566fc4f896ce7ff75e": {
+   "id": "9c09a3823fd46d566fc4f896ce7ff75e",
+   "company": "Ao Ds",
+   "role": "Work From Home - Part-time Client Relations Associate",
+   "location": "Philadelphia"
+  },
+  "9e687e1a27f219bdc6109284016ff2e8": {
+   "id": "9e687e1a27f219bdc6109284016ff2e8",
+   "company": "Ao Ds",
+   "role": "Fully Remote Client Retention Associate",
+   "location": "Brookside"
+  },
+  "120d3284ecb7a2b8535294a0cc41e642": {
+   "id": "120d3284ecb7a2b8535294a0cc41e642",
+   "company": "Tesco",
+   "role": "Tesco Colleague",
+   "location": "United States"
+  },
+  "ac2c3d90d4e448a52d44c7b91b7567fe": {
+   "id": "ac2c3d90d4e448a52d44c7b91b7567fe",
+   "company": "Dollar Tree",
+   "role": "Customer Service Associate",
+   "location": "New York"
+  },
+  "605f9696d8895a419711252c7f8c158e": {
+   "id": "605f9696d8895a419711252c7f8c158e",
+   "company": "Sodexo North America",
+   "role": "Store Attendant",
+   "location": "DURANT"
+  },
+  "f0f6528c4a48c090956c11e83c931da0": {
+   "id": "f0f6528c4a48c090956c11e83c931da0",
+   "company": "Walmart",
+   "role": "Fashion Team Associate",
+   "location": "Wyncote"
+  },
+  "6aa6f114d339239ee5fbaa0686f0d56a": {
+   "id": "6aa6f114d339239ee5fbaa0686f0d56a",
+   "company": "Petco",
+   "role": "Sales Associate",
+   "location": "1876"
+  },
+  "4998b8e2a5b6ff5bedda35a1dc2a595b": {
+   "id": "4998b8e2a5b6ff5bedda35a1dc2a595b",
+   "company": "Action",
+   "role": "Verkäufer (m/w/d)",
+   "location": "De"
+  },
+  "773a984dd19d216b4a554ffdf58f244e": {
+   "id": "773a984dd19d216b4a554ffdf58f244e",
+   "company": "DICK'S Sporting Goods",
+   "role": "Teammate Sport & Outdoor",
+   "location": "Store"
+  },
+  "7c1fa6e44ff76008594780cfcb4e80df": {
+   "id": "7c1fa6e44ff76008594780cfcb4e80df",
+   "company": "Arcis Golf",
+   "role": "Golf Retail Sales Associate",
+   "location": "Houston"
+  },
+  "5895080c65467e30758cc744f83dd43e": {
+   "id": "5895080c65467e30758cc744f83dd43e",
+   "company": "Free People (URBN)",
+   "role": "Anthropologie Sales Associate",
+   "location": "Boston"
+  },
+  "7794f669df920fae6da2d886c474676f": {
+   "id": "7794f669df920fae6da2d886c474676f",
+   "company": "TJX Australia (TK Maxx)",
+   "role": "Merchandise Retail Associate Dolphin Mall",
+   "location": "Miami"
+  },
+  "46de9c99dcf7121192c53574d2162692": {
+   "id": "46de9c99dcf7121192c53574d2162692",
+   "company": "TJX Companies",
+   "role": "Seasonal Help",
+   "location": "Birmingham"
+  },
+  "13ef9b7082eaf760452b0923c171905b": {
+   "id": "13ef9b7082eaf760452b0923c171905b",
+   "company": "TJX Australia (TK Maxx)",
+   "role": "Temporary Sales Associate",
+   "location": "Orlando"
+  },
+  "d6b1bafe6ab165f3cfc5ffa54beede92": {
+   "id": "d6b1bafe6ab165f3cfc5ffa54beede92",
+   "company": "TJX Australia (TK Maxx)",
+   "role": "Sales Associate",
+   "location": "Cincinnati"
+  },
+  "26559bce5d86cbc6b1392b6018f13b94": {
+   "id": "26559bce5d86cbc6b1392b6018f13b94",
+   "company": "Carter's, Inc.",
+   "role": "Sales Associate",
+   "location": "Mobile"
+  },
+  "cf6f7181d74c0deb9849dc367b6c0f6a": {
+   "id": "cf6f7181d74c0deb9849dc367b6c0f6a",
+   "company": "Ann Taylor",
+   "role": "Sales Associate",
+   "location": "Columbia"
+  },
+  "f0a259fb4cf8e450366c14356b4a2b30": {
+   "id": "f0a259fb4cf8e450366c14356b4a2b30",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Verkäufer In Teilzeit (m/w/d)",
+   "location": "Steinheim An Der Murr"
+  },
+  "fef62d4ce77a308bd89f9de8873cae61": {
+   "id": "fef62d4ce77a308bd89f9de8873cae61",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Verkäufer Bedientheke In Teilzeit - Befristet (m/w/d)",
+   "location": "Siegen"
+  },
+  "c45be348bd8fa140827b45bddbcb29e5": {
+   "id": "c45be348bd8fa140827b45bddbcb29e5",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Verkäufer (m/w/d)",
+   "location": "Konz"
+  },
+  "add7cc5f5083a55d504cfbbadb7ce3ac": {
+   "id": "add7cc5f5083a55d504cfbbadb7ce3ac",
+   "company": "Kaufland Stiftung & Co. KG",
+   "role": "Verkäufer Bedientheke In Teilzeit (m/w/d)",
+   "location": "Halle (Saale)"
+  },
+  "f75dd1031aa2cae8ba872dc4e452ebc7": {
+   "id": "f75dd1031aa2cae8ba872dc4e452ebc7",
+   "company": "Coach (Tapestry, Inc.)",
+   "role": "Temporary Sales Associate",
+   "location": "Orlando"
+  },
+  "50b300534dc4958fec7b6cf35f203aa9": {
+   "id": "50b300534dc4958fec7b6cf35f203aa9",
+   "company": "Coach (Tapestry, Inc.)",
+   "role": "Sales Associate Iii",
+   "location": "Virginia Beach"
+  },
+  "e5bf55c848d72755d5c41b40c5f7dae3": {
+   "id": "e5bf55c848d72755d5c41b40c5f7dae3",
+   "company": "Luxottica Retail Australia Pty Ltd",
+   "role": "Sales Associate Macy's Fashion Show",
+   "location": "Las Vegas"
+  },
+  "94fd3473df1ef7bbccf2e1abd22f74cb": {
+   "id": "94fd3473df1ef7bbccf2e1abd22f74cb",
+   "company": "Macy’s",
+   "role": "Seasonal Retail Sales Associate, University Town Center - Fl",
+   "location": "Bradenton"
+  },
+  "864962dcd64dc35aa7e6e94c692487f7": {
+   "id": "864962dcd64dc35aa7e6e94c692487f7",
+   "company": "Macy’s",
+   "role": "Sales Associate - Sun, Full Time - North Michigan",
+   "location": "Chicago"
+  },
+  "6e427a796e8cb4387d723b4e3090499e": {
+   "id": "6e427a796e8cb4387d723b4e3090499e",
+   "company": "Macy’s",
+   "role": "Retail Fragrances Sales Associate, Las Vegas Fashion Show - Full Time",
+   "location": "Las Vegas"
+  },
+  "06b1bf5f9459281e3cf41b541c409fc5": {
+   "id": "06b1bf5f9459281e3cf41b541c409fc5",
+   "company": "Macy's",
+   "role": "Seasonal Retail Sales Associate, Santa Anita",
+   "location": "Los Angeles"
+  },
+  "0a960693e0531431c7bd90cd96f16d0c": {
+   "id": "0a960693e0531431c7bd90cd96f16d0c",
+   "company": "Macy’s",
+   "role": "Cosmetics Beauty Advisor - Chanel Womens Fragrances, Full Time - South Coast Plaza",
+   "location": "Los Angeles"
+  },
+  "146354a57917d2808d8ba1bfba8e7645": {
+   "id": "146354a57917d2808d8ba1bfba8e7645",
+   "company": "Macy's",
+   "role": "Seasonal Retail Commission Sales Associate, Herald Square",
+   "location": "New York"
+  },
+  "36e53ab6a519b7fd2332efb0d89b3688": {
+   "id": "36e53ab6a519b7fd2332efb0d89b3688",
+   "company": "Macy’s",
+   "role": "Beauty Advisor - Chanel Beaute, South Hills Village Mall - Full Time",
+   "location": "Pittsburgh"
+  },
+  "fcff25dfa4400b8436e9eb0cb267f268": {
+   "id": "fcff25dfa4400b8436e9eb0cb267f268",
+   "company": "Macy’s",
+   "role": "Seasonal Retail Fragrances Sales Associate, Warwick Mall",
+   "location": "Providence"
+  },
+  "8d3827407fe66cdcb99bc8b3c94471ae": {
+   "id": "8d3827407fe66cdcb99bc8b3c94471ae",
+   "company": "Macy's",
+   "role": "Seasonal Retail Sales Associate, South Park",
+   "location": "San Antonio"
+  },
+  "0cb9a6ce94a587194e92c67b7e68732e": {
+   "id": "0cb9a6ce94a587194e92c67b7e68732e",
+   "company": "Macy's",
+   "role": "Seasonal Retail Fragrances Sales Associate, Citrus Park",
+   "location": "Tampa"
+  },
+  "d98b3b2c7ba029212d1bf0868d2c9482": {
+   "id": "d98b3b2c7ba029212d1bf0868d2c9482",
+   "company": "Macy's",
+   "role": "Seasonal Retail Fragrances Sales Associate, Fair Oaks Mall",
+   "location": "Washington D C"
+  },
+  "3d737e41fbbcb059ea46b80f338e778c": {
+   "id": "3d737e41fbbcb059ea46b80f338e778c",
+   "company": "Macy's",
+   "role": "Retail Sales Associate, Southlake Mall - Ga - Full Time",
+   "location": "Atlanta"
+  },
+  "f9e60b35289024ddd50bf1f51882e5b8": {
+   "id": "f9e60b35289024ddd50bf1f51882e5b8",
+   "company": "Macy’s",
+   "role": "Retail Sales Associate - Womens Shoes, Boca Raton Town Center - Part Time",
+   "location": "Miami"
+  },
+  "0115e266a4debb07465d5cf2b889961b": {
+   "id": "0115e266a4debb07465d5cf2b889961b",
+   "company": "Macy's",
+   "role": "Retail Sales Associate, Kings Plaza - Full Time",
+   "location": "New York"
+  },
+  "fdc9b16e3562297adbbf99ac4fb9f700": {
+   "id": "fdc9b16e3562297adbbf99ac4fb9f700",
+   "company": "Macy's",
+   "role": "Retail Selling Support Associate - Womens Clothing, Montclair Plaza - Full Time",
+   "location": "New York"
+  },
+  "15612e49887a734cfe99b59b144abc4a": {
+   "id": "15612e49887a734cfe99b59b144abc4a",
+   "company": "Macy's",
+   "role": "Retail Sales Associate, Rockaway Town Square - Full Time",
+   "location": "New York"
+  },
+  "2c34c7bdad73514ff2b9e3c5c2b20037": {
+   "id": "2c34c7bdad73514ff2b9e3c5c2b20037",
+   "company": "Macy's",
+   "role": "Retail Sales Associate, Staten Island - Full Time",
+   "location": "New York"
+  },
+  "8d60d6517c1a6d4acd1f2f9994815af3": {
+   "id": "8d60d6517c1a6d4acd1f2f9994815af3",
+   "company": "Macy's",
+   "role": "Retail Sales Associate, Bridgewater Commons - Full Time",
+   "location": "New York"
+  },
+  "ee27509170fd5540edc7b17949e9185f": {
+   "id": "ee27509170fd5540edc7b17949e9185f",
+   "company": "Macy’s",
+   "role": "Retail Sales Associate - Womens Shoes, Freehold Raceway - Full Time",
+   "location": "New York"
+  },
+  "af0beaa898034625e66d8eb9d0fc9971": {
+   "id": "af0beaa898034625e66d8eb9d0fc9971",
+   "company": "Macy’s",
+   "role": "Retail Sales Associate - Womens Shoes, Cross County - Full Time",
+   "location": "New York"
+  },
+  "f7d6dd24e93d6a1b170a120d91ce4131": {
+   "id": "f7d6dd24e93d6a1b170a120d91ce4131",
+   "company": "Macy's",
+   "role": "Retail Sales Associate - Womens Shoes, Millenia - Full Time",
+   "location": "Orlando"
+  },
+  "1886d18c11fef5c81d704012d9d2a2c1": {
+   "id": "1886d18c11fef5c81d704012d9d2a2c1",
+   "company": "Macy’s",
+   "role": "Retail Selling Support Associate - Womens Clothing, Northpark Center - Part Time",
+   "location": "Dallas"
+  },
+  "d4eaeadad889f2c0e001b0fa238b5554": {
+   "id": "d4eaeadad889f2c0e001b0fa238b5554",
+   "company": "Macy’s",
+   "role": "Retail Merchandising Support Associate, Galleria At Houston - Part Time",
+   "location": "Houston"
+  },
+  "608a7271b15b536a9adb06a999e6b88d": {
+   "id": "608a7271b15b536a9adb06a999e6b88d",
+   "company": "Macy’s",
+   "role": "Retail Selling Support Associate - Womens Clothing, Santa Anita - Full Time",
+   "location": "Los Angeles"
+  },
+  "92c474ca4af74fcd69504308eb01c649": {
+   "id": "92c474ca4af74fcd69504308eb01c649",
+   "company": "Macy's",
+   "role": "Retail Fulfillment And Receiving Support Associate, University Square - Part Time",
+   "location": "New York"
   },
   "5c346188c25677abd74bf99b1610a444": {
    "id": "5c346188c25677abd74bf99b1610a444",
@@ -5882,12 +6290,6 @@
    "role": "Retail Store Associate (seasonal)",
    "location": "Houston"
   },
-  "2c2bf7f54c1c7622f9b08ee05dcf5579": {
-   "id": "2c2bf7f54c1c7622f9b08ee05dcf5579",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Building Materials - Day",
-   "location": "Dallas"
-  },
   "93f76e265d97e7805e9ccc2bfa345897": {
    "id": "93f76e265d97e7805e9ccc2bfa345897",
    "company": "Lowes Companies Inc",
@@ -5906,425 +6308,29 @@
    "role": "Full Time - Sales Associate - Building Materials - Opening",
    "location": "Camillus"
   },
-  "1fd3308d7aac8ad01456ddb80ff58fa7": {
-   "id": "1fd3308d7aac8ad01456ddb80ff58fa7",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Outside Lawn & Garden - Day",
-   "location": "Henrico"
+  "b6802719bdb932fb01879f03af4cd54a": {
+   "id": "b6802719bdb932fb01879f03af4cd54a",
+   "company": "Medasource",
+   "role": "Contract Specialist",
+   "location": "Milwaukee"
   },
-  "ca128f13da18a9d7b3fc73a0a68b6e41": {
-   "id": "ca128f13da18a9d7b3fc73a0a68b6e41",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Outside Lawn & Garden - Opening",
-   "location": "Henrico"
-  },
-  "48ff3a102ba0f3fb0e97416ada574ece": {
-   "id": "48ff3a102ba0f3fb0e97416ada574ece",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Merchandising Service Associate - Day",
-   "location": "Commerce Township"
-  },
-  "df34a19e487612f95a098177066853c8": {
-   "id": "df34a19e487612f95a098177066853c8",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Building Materials - Closing",
-   "location": "Albuquerque"
-  },
-  "0f3d63f7c428cb45f0a2c2d38599beda": {
-   "id": "0f3d63f7c428cb45f0a2c2d38599beda",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Plumbing - Opening",
-   "location": "Harrisburg"
-  },
-  "50694d4bbf9635d858762ba6d671663d": {
-   "id": "50694d4bbf9635d858762ba6d671663d",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Paint - Opening",
-   "location": "Knoxville"
-  },
-  "74759ec3bb90d20c28e6c4af9bc96705": {
-   "id": "74759ec3bb90d20c28e6c4af9bc96705",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Paint - Closing",
-   "location": "Raleigh"
-  },
-  "5e6861fcd7150091ca8d01e97791f3e7": {
-   "id": "5e6861fcd7150091ca8d01e97791f3e7",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Hardware - Day",
-   "location": "Sioux Falls"
-  },
-  "d3f6ffe3c9d3bd594af59e7177bbd1b3": {
-   "id": "d3f6ffe3c9d3bd594af59e7177bbd1b3",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Flooring - Opening",
-   "location": "Lees Summit"
-  },
-  "42891d4b4aca6b3636b75f43813904cc": {
-   "id": "42891d4b4aca6b3636b75f43813904cc",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Outside Lawn & Garden - Closing",
-   "location": "South Point"
-  },
-  "d750bc0ccba87f9b02ebd150c0405481": {
-   "id": "d750bc0ccba87f9b02ebd150c0405481",
-   "company": "Lowes Companies Inc",
-   "role": "Full Time - Sales Associate - Electrical & Lighting - Day",
-   "location": "Washington D C"
-  },
-  "9fdf11f92940b4fc5f82cda0a8133145": {
-   "id": "9fdf11f92940b4fc5f82cda0a8133145",
-   "company": "Lidl Ltd",
-   "role": "Wsparcie Sklepu (umowa-zlecenie)",
+  "03867789226184ec97960885724bbe86": {
+   "id": "03867789226184ec97960885724bbe86",
+   "company": "HDR",
+   "role": "Rail Construction Eit/coordinator",
    "location": "United States"
   },
-  "dba2d29cbf01c6ad3affc56d23d02752": {
-   "id": "dba2d29cbf01c6ad3affc56d23d02752",
-   "company": "Lidl Ltd",
-   "role": "Świąteczne Wsparcie Sklepu (umowa Zlecenie)",
-   "location": "United States"
+  "b22a1882e68770e2aa74598e924f254c": {
+   "id": "b22a1882e68770e2aa74598e924f254c",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Coordinateur En Gestion De La Masse",
+   "location": "Saint-Bruno"
   },
-  "045fca271842117411d2f909d7cc877f": {
-   "id": "045fca271842117411d2f909d7cc877f",
-   "company": "Ao Ds",
-   "role": "Client Experience Associate - Work From Home",
-   "location": "Hamilton"
-  },
-  "94d4aaeae27c75b6e0f09eba06fd8ef0": {
-   "id": "94d4aaeae27c75b6e0f09eba06fd8ef0",
-   "company": "Ao Ds",
-   "role": "Fully Remote - Client Relations Associate",
-   "location": "Redmond +2"
-  },
-  "17f858ee9c5f4877765f06c08c54fe49": {
-   "id": "17f858ee9c5f4877765f06c08c54fe49",
-   "company": "Ao Ds",
-   "role": "Remote - Client Experience Associate",
-   "location": "Chesapeake"
-  },
-  "711fa64c822c2c2ea86ce00dc1d8117a": {
-   "id": "711fa64c822c2c2ea86ce00dc1d8117a",
-   "company": "Ao Ds",
-   "role": "Work From Home Client Retention Associate",
-   "location": "Lawton +2"
-  },
-  "8c6d837f0c2f95b5275ab01fb37de9cd": {
-   "id": "8c6d837f0c2f95b5275ab01fb37de9cd",
-   "company": "Ao Ds",
-   "role": "Work From Home - Part-time Client Experience Associate",
-   "location": "Passaic +1"
-  },
-  "53d78f5b2749e4cf95518e39d0aeab68": {
-   "id": "53d78f5b2749e4cf95518e39d0aeab68",
-   "company": "Ao Ds",
-   "role": "At-home Client Enrollment Associate",
-   "location": "Kahului"
-  },
-  "605f9696d8895a419711252c7f8c158e": {
-   "id": "605f9696d8895a419711252c7f8c158e",
-   "company": "Sodexo North America",
-   "role": "Store Attendant",
-   "location": "DURANT"
-  },
-  "ad04b0f5ff2b03aa93053141ca766712": {
-   "id": "ad04b0f5ff2b03aa93053141ca766712",
-   "company": "Dollar Tree",
-   "role": "Customer Service Associate Ii",
-   "location": "Burnham"
-  },
-  "5659d0bd21167ba8c5dde5d0fc3e311f": {
-   "id": "5659d0bd21167ba8c5dde5d0fc3e311f",
-   "company": "RXO, Inc.",
-   "role": "Warehouse Associate",
-   "location": "Kansas City"
-  },
-  "c4130e462b86b1054da9c3e32fbadffc": {
-   "id": "c4130e462b86b1054da9c3e32fbadffc",
-   "company": "Petco",
-   "role": "Sales Associate",
-   "location": "0282"
-  },
-  "3d3b16e442600340d62dd10ce422b42c": {
-   "id": "3d3b16e442600340d62dd10ce422b42c",
-   "company": "Estée Lauder",
-   "role": "יועץ/ת יופי -- חנות חברה -- 4-6 משמרות בשבוע -- מרכז בילו -- קרית עקרון",
-   "location": "Bilbao"
-  },
-  "0bd58008bedd10d0c09ec69657707cbe": {
-   "id": "0bd58008bedd10d0c09ec69657707cbe",
-   "company": "Tesco",
-   "role": "Tesco Colleague - Post Office - Northchurch Express",
-   "location": "Northchurch"
-  },
-  "e70dbf7622e3caaf0b0e5dff460182da": {
-   "id": "e70dbf7622e3caaf0b0e5dff460182da",
-   "company": "Johnson Brothers",
-   "role": "Warehouse Receiving Clerk, Day Shift",
-   "location": "Indianapolis"
-  },
-  "0aa1e805a2f0c818da06fc58f42ab34f": {
-   "id": "0aa1e805a2f0c818da06fc58f42ab34f",
-   "company": "Menards",
-   "role": "Full-time Sales",
-   "location": "Des Moines"
-  },
-  "ac23ae5de7caed1854cf8a175a127dfa": {
-   "id": "ac23ae5de7caed1854cf8a175a127dfa",
-   "company": "CarMax",
-   "role": "Customer Specialist, $1,000 Sign-on Bonus!",
-   "location": "Kansas City"
-  },
-  "36910c4d3accadc8307b748542631549": {
-   "id": "36910c4d3accadc8307b748542631549",
-   "company": "TJX Australia (TK Maxx)",
-   "role": "Part Time Sales Associate",
-   "location": "Houston"
-  },
-  "351335f935126815bf9b94be5001ffbf": {
-   "id": "351335f935126815bf9b94be5001ffbf",
-   "company": "TJX Australia (TK Maxx)",
-   "role": "70120-merchandise Associate",
-   "location": "New York"
-  },
-  "8139435df2325dc4f4d316d63178b90e": {
-   "id": "8139435df2325dc4f4d316d63178b90e",
-   "company": "TJX Australia (TK Maxx)",
-   "role": "4am - 11am Retail Associate",
-   "location": "Ruston"
-  },
-  "4612ee0d796abdfaa53c11216736f0fe": {
-   "id": "4612ee0d796abdfaa53c11216736f0fe",
-   "company": "TJX Australia (TK Maxx)",
-   "role": "Homesense Seasonal Associate",
-   "location": "North Wales"
-  },
-  "1073a5b56a7b5a396d5d149cc6dff569": {
-   "id": "1073a5b56a7b5a396d5d149cc6dff569",
-   "company": "TJX Australia (TK Maxx)",
-   "role": "Customer Experience Coordinator",
-   "location": "Ruston"
-  },
-  "0be08d87d6d2c57f4b39b332a20ff256": {
-   "id": "0be08d87d6d2c57f4b39b332a20ff256",
-   "company": "Fiserv",
-   "role": "Warehouse Associate",
-   "location": "Bloomington"
-  },
-  "cde14d5a04b1c96e813d77645a010b62": {
-   "id": "cde14d5a04b1c96e813d77645a010b62",
-   "company": "Carter's, Inc.",
-   "role": "Sales Associate",
-   "location": "Baltimore"
-  },
-  "b990f7edc8149fec9cde4911e34f6db2": {
-   "id": "b990f7edc8149fec9cde4911e34f6db2",
-   "company": "Repco Australia - A Division of GPC Asia Pacific",
-   "role": "Distribution Center Inventory Control And Qa Associate (part Time)",
-   "location": "Kansas City"
-  },
-  "7399528fcfd6b7522657e0ffe04d768e": {
-   "id": "7399528fcfd6b7522657e0ffe04d768e",
-   "company": "Luxottica Retail Australia Pty Ltd",
-   "role": "Sales Associate",
-   "location": "Las Vegas"
-  },
-  "4f7b2a6a99d34af84a995233e8eb3106": {
-   "id": "4f7b2a6a99d34af84a995233e8eb3106",
-   "company": "Luxottica",
-   "role": "Sales Associate",
-   "location": "Dallas"
-  },
-  "8946a247ddc707441d42642f9f40fcb5": {
-   "id": "8946a247ddc707441d42642f9f40fcb5",
-   "company": "Luxottica Retail Australia Pty Ltd",
-   "role": "Eyecare Sales Associate",
-   "location": "Dallas"
-  },
-  "009c3f9944c8ad04a347968af19df1a9": {
-   "id": "009c3f9944c8ad04a347968af19df1a9",
-   "company": "Ann Taylor",
-   "role": "Sales Associate",
-   "location": "Knoxville"
-  },
-  "9eed1f8dad6b2f350310dd4913d96a94": {
-   "id": "9eed1f8dad6b2f350310dd4913d96a94",
-   "company": "Coach (Tapestry, Inc.)",
-   "role": "Temporary Sales Associate",
-   "location": "Dallas"
-  },
-  "b5473efaee51b68e133aa2c0265b73f9": {
-   "id": "b5473efaee51b68e133aa2c0265b73f9",
-   "company": "Coach (Tapestry, Inc.)",
-   "role": "Sales Support Associate Iii",
-   "location": "Miami"
-  },
-  "65d417323ba2c9a809f0163046c74405": {
-   "id": "65d417323ba2c9a809f0163046c74405",
-   "company": "Nordstrom",
-   "role": "Seasonal Retail Customer Service - Bunker Hill Rack",
-   "location": "Houston"
-  },
-  "45b90423b14e89827b8ef8fc1ce51eca": {
-   "id": "45b90423b14e89827b8ef8fc1ce51eca",
-   "company": "Hy-Vee",
-   "role": "Aisles Online Shopper",
-   "location": "New York"
-  },
-  "0896c0185c6571ec7a36dc2d15c69886": {
-   "id": "0896c0185c6571ec7a36dc2d15c69886",
-   "company": "Action",
-   "role": "Minijob Verkauf (m/w/d)",
-   "location": "De"
-  },
-  "22675c1b68e997f3875304175a679ff5": {
-   "id": "22675c1b68e997f3875304175a679ff5",
-   "company": "Action",
-   "role": "Verkäufer (m/w/d)",
-   "location": "De"
-  },
-  "ab0f1c722781dfda829a47519dd7ebaa": {
-   "id": "ab0f1c722781dfda829a47519dd7ebaa",
-   "company": "Walmart",
-   "role": "General Merchandise Team Associate",
-   "location": "Indianapolis"
-  },
-  "31570ad0b7e565dd930040d9f9490945": {
-   "id": "31570ad0b7e565dd930040d9f9490945",
-   "company": "Iceland Foods",
-   "role": "Retail Assistant",
-   "location": "Buckley"
-  },
-  "7d341b5a5c38c077ce5f988fc347241b": {
-   "id": "7d341b5a5c38c077ce5f988fc347241b",
-   "company": "Primark",
-   "role": "Replenishment Sales Associate (part-time)",
-   "location": "Washington D C"
-  },
-  "d55e5d1b28b3f21fc03cf739512638fc": {
-   "id": "d55e5d1b28b3f21fc03cf739512638fc",
-   "company": "Primark",
-   "role": "Sales Associate (full-time)",
-   "location": "Washington D C"
-  },
-  "9ad2bd9e63fb9c3cbda42dc736add83e": {
-   "id": "9ad2bd9e63fb9c3cbda42dc736add83e",
-   "company": "lidl",
-   "role": "Świąteczne Wsparcie Sklepu (umowa Zlecenie)",
-   "location": "United States"
-  },
-  "7a160c1215619dc984e47e9dff8f49f3": {
-   "id": "7a160c1215619dc984e47e9dff8f49f3",
-   "company": "lidl",
-   "role": "Wsparcie Sklepu (umowa-zlecenie)",
-   "location": "United States"
-  },
-  "5653661eb45e9718b65f50a0b3c3c2b0": {
-   "id": "5653661eb45e9718b65f50a0b3c3c2b0",
-   "company": "lidl",
-   "role": "Customer Assistant",
-   "location": "United States"
-  },
-  "ff91a2652d5ae429ca93de6a332c2208": {
-   "id": "ff91a2652d5ae429ca93de6a332c2208",
-   "company": "Lush",
-   "role": "Seasonal Ambassador - Oak Park Mall",
-   "location": "Kansas City"
-  },
-  "7abb24e032ce4fc53a87160622fe1a8d": {
-   "id": "7abb24e032ce4fc53a87160622fe1a8d",
-   "company": "Nothing Bundt Cakes",
-   "role": "Guest Service",
-   "location": "Carle Place"
-  },
-  "fd1a3e559bd54186491806080336569f": {
-   "id": "fd1a3e559bd54186491806080336569f",
-   "company": "National Vision",
-   "role": "Sales Associate – Optical - Part Time",
-   "location": "New York"
-  },
-  "9dadcf6324978307dc9b2bd4f21cc348": {
-   "id": "9dadcf6324978307dc9b2bd4f21cc348",
-   "company": "Jerry",
-   "role": "Remote Sales Associate - Retail/service Backgrounds Welcome!",
-   "location": "New York"
-  },
-  "61fafbb61ed6a3fdbea1d7075169b707": {
-   "id": "61fafbb61ed6a3fdbea1d7075169b707",
-   "company": "Firstsource",
-   "role": "Customer Service Associate",
-   "location": "Mumbai"
-  },
-  "6f32ad4c3ed18ba0262ae66f11ec22a8": {
-   "id": "6f32ad4c3ed18ba0262ae66f11ec22a8",
-   "company": "Adecco Staffing",
-   "role": "CWR Warehouse Associate I",
-   "location": "Kansas City"
-  },
-  "680c7a470238ac838ee068141ff1ff8a": {
-   "id": "680c7a470238ac838ee068141ff1ff8a",
-   "company": "United States Postal Service",
-   "role": "Florida - Pse Sales & Svcs/distribution Associate oca-paddock Br - 2026-11-27",
-   "location": "Florida"
-  },
-  "9441514e55c441495fb8f3fca6c4bbd8": {
-   "id": "9441514e55c441495fb8f3fca6c4bbd8",
-   "company": "United States Postal Service",
-   "role": "Connecticut - Pse Sales & Svcs/distribution Associate gfe-ledyard Br - 2026-11-27",
-   "location": "Connecticut"
-  },
-  "48cefbd14520d357b9c5c318496b4d86": {
-   "id": "48cefbd14520d357b9c5c318496b4d86",
-   "company": "Maddoxindustrialtransformer",
-   "role": "Warehouse Associate",
-   "location": "Houston"
-  },
-  "4c9966c2b4da6d8213c428a8ec9d8834": {
-   "id": "4c9966c2b4da6d8213c428a8ec9d8834",
-   "company": "Victoria’s Secret",
-   "role": "Selling Associate-the Sands Shopping Center",
-   "location": "New York"
-  },
-  "d34459c0bd4fa65a383be3b084797247": {
-   "id": "d34459c0bd4fa65a383be3b084797247",
-   "company": "Toys \"R\" Us",
-   "role": "Toys\"r\"us Sales Associate",
-   "location": "Virginia Beach"
-  },
-  "a515438fb4891722080fed27960ad554": {
-   "id": "a515438fb4891722080fed27960ad554",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Kundenberater Kundenservice - Schwerpunkt Kasse (m/w/d)",
-   "location": "Rostock +1"
-  },
-  "24251e03818a3950ec8cdd2a1f40763a": {
-   "id": "24251e03818a3950ec8cdd2a1f40763a",
-   "company": "Ao Ds",
-   "role": "Remote - Client Relations Associate",
-   "location": "Kenosha +2"
-  },
-  "daaffdf396a7467b1289f7dba18f3f3d": {
-   "id": "daaffdf396a7467b1289f7dba18f3f3d",
-   "company": "Ao Ds",
-   "role": "Work From Home - Client Experience Associate",
-   "location": "Spokane +2"
-  },
-  "066c5594988b69f357dc13d604a8cb69": {
-   "id": "066c5594988b69f357dc13d604a8cb69",
-   "company": "Ao Ds",
-   "role": "Work From Home - Client Relations Associate",
-   "location": "Herriman +1"
-  },
-  "13b2943ce02b224da5c2b7d942d9f8fa": {
-   "id": "13b2943ce02b224da5c2b7d942d9f8fa",
-   "company": "Ao Ds",
-   "role": "Fully Remote Client Retention Associate",
-   "location": "Box Elder"
-  },
-  "9275554ee967f0c868435fa7094d68dd": {
-   "id": "9275554ee967f0c868435fa7094d68dd",
-   "company": "Ao Ds",
-   "role": "Work From Home - Part-time Client Relations Associate",
-   "location": "Horace"
+  "b3139800c8ccb23706e587d8715a0bed": {
+   "id": "b3139800c8ccb23706e587d8715a0bed",
+   "company": "City of Atlanta",
+   "role": "Administrative Assistant I",
+   "location": "Atlanta"
   },
   "2acc41b72dcf807fd1e026332c77dc07": {
    "id": "2acc41b72dcf807fd1e026332c77dc07",
@@ -6337,6 +6343,12 @@
    "company": "DACHSER SE",
    "role": "Lagermitarbeiter (m/w/d) Wareneingang Spätschicht",
    "location": "Freiburg +1"
+  },
+  "e29be1a5f9baefbb3745b2589f06a38c": {
+   "id": "e29be1a5f9baefbb3745b2589f06a38c",
+   "company": "Malone Solutions",
+   "role": "Inventory Clerk / Administrative Assistant",
+   "location": "Charleston"
   },
   "02d18dd3fd66c1a7355c1c30c3896f88": {
    "id": "02d18dd3fd66c1a7355c1c30c3896f88",
@@ -6355,12 +6367,6 @@
    "company": "Jacobs Engineering",
    "role": "Entry Level Field Logistics Coordinator",
    "location": "Unknown +1"
-  },
-  "b6802719bdb932fb01879f03af4cd54a": {
-   "id": "b6802719bdb932fb01879f03af4cd54a",
-   "company": "Medasource",
-   "role": "Contract Specialist",
-   "location": "Milwaukee"
   },
   "cb154b556494ed234d8c5c817bcee71d": {
    "id": "cb154b556494ed234d8c5c817bcee71d",
@@ -6464,6 +6470,18 @@
    "role": "(Entry level) Events Coordinator",
    "location": "Islandwide"
   },
+  "fc4feaef532b482a01ac73dec319205d": {
+   "id": "fc4feaef532b482a01ac73dec319205d",
+   "company": "Hilton",
+   "role": "Human Resources Coordinator- Part Time",
+   "location": "Key West"
+  },
+  "24751112bc4f7f1b6b9add1d9ded8909": {
+   "id": "24751112bc4f7f1b6b9add1d9ded8909",
+   "company": "Hilton Worldwide",
+   "role": "Human Resources Coordinator- Part Time",
+   "location": "Key West"
+  },
   "48c9a43b5688f539631fbc767c5f5bfb": {
    "id": "48c9a43b5688f539631fbc767c5f5bfb",
    "company": "hr.wisc.edu",
@@ -6523,12 +6541,6 @@
    "company": "ABB Ltd",
    "role": "Hr Operations Assistant",
    "location": "Stryama"
-  },
-  "e29be1a5f9baefbb3745b2589f06a38c": {
-   "id": "e29be1a5f9baefbb3745b2589f06a38c",
-   "company": "Malone Solutions",
-   "role": "Inventory Clerk / Administrative Assistant",
-   "location": "Charleston"
   },
   "998d51cae5aa811ea55e996582bab8f7": {
    "id": "998d51cae5aa811ea55e996582bab8f7",
@@ -6775,36 +6787,6 @@
    "company": "JetBlue Airways",
    "role": "Assistant Administrative",
    "location": "Boston"
-  },
-  "9527c02d8a960d549decf03ce76a0862": {
-   "id": "9527c02d8a960d549decf03ce76a0862",
-   "company": "AXA UK",
-   "role": "Assistante De Direction F/h",
-   "location": "Suresnes +1"
-  },
-  "788267037797ca042b5213d1fe54da8d": {
-   "id": "788267037797ca042b5213d1fe54da8d",
-   "company": "May Institute",
-   "role": "Assistant Program Coordinator",
-   "location": "Boston"
-  },
-  "c09f808daefc7cf417c9952950d64446": {
-   "id": "c09f808daefc7cf417c9952950d64446",
-   "company": "Glanbia",
-   "role": "Copy Of Administrative Assistant",
-   "location": "New York"
-  },
-  "b5a8a9703ef1e6faecb6bef1dfcf9467": {
-   "id": "b5a8a9703ef1e6faecb6bef1dfcf9467",
-   "company": "DBA Construction",
-   "role": "Project Coordinator",
-   "location": "Unknown +1"
-  },
-  "0031adb48395eb9ca915da7cf345c801": {
-   "id": "0031adb48395eb9ca915da7cf345c801",
-   "company": "Glanbia",
-   "role": "Administrative Assistant",
-   "location": "Houston"
   }
  }
 }
