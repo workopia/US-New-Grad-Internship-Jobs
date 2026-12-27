@@ -77187,4 +77187,165 @@
 <tr><td>Brigham and Women's Faulkner Hospital</td><td>Referral Specialist</td><td>Allentown</td><td>2026-12-26</td></tr>
 <tr><td>Cumming Group</td><td>Tool Install Financial Project Coordinator</td><td>Arizona</td><td>2026-12-26</td></tr>
 <tr><td>University Of Massachusetts</td><td>Student And Family Support Services Coordinator (part-time, Temporary)</td><td>Umass Lowell +1</td><td>2026-12-26</td></tr>
+<tr><td>Ao Ds</td><td>Remote - Client Relations Manager Trainee</td><td>North Bennington +1</td><td>2026-12-27</td></tr>
+<tr><td>The Indian Hotels Company Ltd</td><td>Apprentice</td><td>Gj</td><td>2026-12-27</td></tr>
+<tr><td>Westinghouse Electric Company LLC</td><td>Account Management Associate</td><td>Krakow</td><td>2026-12-27</td></tr>
+<tr><td>WAVEWORKS</td><td>0️⃣ experience required! [Entry-Level] Business Associate Trainee- ASAP!</td><td>Islandwide</td><td>2026-12-27</td></tr>
+<tr><td>Acluinternships</td><td>Spring 2027 Undergraduate Intern, Information Technology Department</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Sitel</td><td>Opportunité Externe - Nous Recrutons Un Stagiaire It Support Sur Casablanca En Cdd.</td><td>Casablanca</td><td>2026-12-27</td></tr>
+<tr><td>Databricks Lakehouse</td><td>Software Engineer - New Grad, Distributed Data Systems (2027 Start)</td><td>Seattle</td><td>2026-12-27</td></tr>
+<tr><td>SambaNova Systems</td><td>Compiler Engineer - New Grad</td><td>Austin</td><td>2026-12-27</td></tr>
+<tr><td>Crosscountry Consulting</td><td>Forward Deployed Software Engineer (recent Graduate) - Dc Metro</td><td>Washington D C</td><td>2026-12-27</td></tr>
+<tr><td>Crosscountry Consulting</td><td>Forward Deployed Software Engineer (recent Graduate) - Chicago</td><td>Chicago</td><td>2026-12-27</td></tr>
+<tr><td>Toyota Manufacturing UK</td><td>Software Engineer (early Career Professional)</td><td>Dallas</td><td>2026-12-27</td></tr>
+<tr><td>Ciena Corporation</td><td>Software Engineer (security) - New Grad</td><td>Atlanta</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>At-home Family Services Specialist</td><td>Martinsburg +1</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Policy Services Specialist</td><td>Rochester +2</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Wfh Member Support Specialist</td><td>Madison +2</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Coverage Support Specialist - Work From Home</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Coverage Support Specialist</td><td>St. Petersburg +2</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Policy Services Specialist - Work From Home</td><td>Provo +2</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Fully Remote - Coverage Support Specialist</td><td>Sanford</td><td>2026-12-27</td></tr>
+<tr><td>Meta</td><td>Software Engineer, Machine Learning</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Meta</td><td>Software Engineer, Product</td><td>San Francisco</td><td>2026-12-27</td></tr>
+<tr><td>Meta Platforms, Inc.</td><td>Software Engineer, Infrastructure</td><td>Seattle</td><td>2026-12-27</td></tr>
+<tr><td>Amazon</td><td>Business Intelligence Engineer III, SCOT-FO</td><td>Austin</td><td>2026-12-27</td></tr>
+<tr><td>Amazon</td><td>Business Intelligence Engineer II, Compliance Shared Services, RISC</td><td>Bengaluru +2</td><td>2026-12-27</td></tr>
+<tr><td>Guidehouse</td><td>Data Scientist</td><td>Washington D.C.</td><td>2026-12-27</td></tr>
+<tr><td>City of Atlanta</td><td>Dwm Data/reporting Analyst I - (financial Administration)</td><td>Atlanta</td><td>2026-12-27</td></tr>
+<tr><td>Verisk Analytics</td><td>Data Analyst - Commercial Property Insurance Programs</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>DEKRA SE</td><td>Auditor</td><td>Shanghai</td><td>2026-12-27</td></tr>
+<tr><td>Scotiabank</td><td>Equity Research Associate, Diversified Industrials</td><td>Unknown +1</td><td>2026-12-27</td></tr>
+<tr><td>InfiCare Inc.</td><td>Registered Nurse - Emergency Department</td><td>Utica</td><td>2026-12-27</td></tr>
+<tr><td>Banfield Pet Hospital</td><td>Licensed Veterinary Technician</td><td>Atlanta</td><td>2026-12-27</td></tr>
+<tr><td>Reckitt Benckiser</td><td>R&amp;d Associate</td><td>United States</td><td>2026-12-27</td></tr>
+<tr><td>HonorHealth</td><td>Medical Assistant Heart Care Mesa</td><td>Phoenix</td><td>2026-12-27</td></tr>
+<tr><td>Memorial Sloan-kettering Cancer Center</td><td>Research Technician, Biobank And Pathology Core</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Banner Medical Group</td><td>Registered Nurse Rn Emergency Department</td><td>Phoenix</td><td>2026-12-27</td></tr>
+<tr><td>Banner Medical Group</td><td>Medical Assistant Plastic Surgery Clinic</td><td>Tucson</td><td>2026-12-27</td></tr>
+<tr><td>Houston Methodist</td><td>Registered Nurse (rn Ii) Emergency Dept, Cinco Ecc, Nightshift</td><td>Houston</td><td>2026-12-27</td></tr>
+<tr><td>Houston Methodist</td><td>Registered Nurse Rn (ii) - Pre-admit Testing</td><td>Los Angeles</td><td>2026-12-27</td></tr>
+<tr><td>Houston Methodist</td><td>Registered Nurse Ii (rn) Bone Marrow Transplant (bmt) Medical Center</td><td>Walter Tower</td><td>2026-12-27</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Commissioning And Testing Technician</td><td>Boston</td><td>2026-12-27</td></tr>
+<tr><td>GoHealth Urgent Care</td><td>Medical Assisant</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>GoHealth Urgent Care</td><td>Medical Assistant</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Ivy Rehab</td><td>Licensed Physical Therapist - Excel Pt</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Silver Cross Hospital</td><td>Rn Ii Registry</td><td>Kankakee</td><td>2026-12-27</td></tr>
+<tr><td>Children's National Hospital</td><td>Ambulatory Patient Care Tech - Primary Care Shaw Metro</td><td>Shaw Metro</td><td>2026-12-27</td></tr>
+<tr><td>Valley Health System</td><td>Certified Medical Assistant / Business Associate, Ob/gyn Paramus, Full Time, Day</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>McDonald's USA (McHire)</td><td>Maintenance</td><td>Charlotte</td><td>2026-12-27</td></tr>
+<tr><td>United Rentals</td><td>Climate And Flooring Service Tech</td><td>Mickleton</td><td>2026-12-27</td></tr>
+<tr><td>Tyson Foods</td><td>Refrigeration Maintenance 2nd Shift Berryville, Ar</td><td>Charlotte</td><td>2026-12-27</td></tr>
+<tr><td>Trek Bikes</td><td>Production Tech</td><td>Orlando</td><td>2026-12-27</td></tr>
+<tr><td>Metso</td><td>Field Service Technician</td><td>United States</td><td>2026-12-27</td></tr>
+<tr><td>Mt</td><td>Field Service Technician Ii- Laboratory Products</td><td>Unknown +1</td><td>2026-12-27</td></tr>
+<tr><td>International Game Technology PLC</td><td>Fintech & Systems Technician Field Services</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Grundfos</td><td>Service Technician</td><td>Unknown +1</td><td>2026-12-27</td></tr>
+<tr><td>Petco</td><td>Sales Associate</td><td>3808</td><td>2026-12-27</td></tr>
+<tr><td>Dollar Tree</td><td>Customer Service Associate</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>EssilorLuxottica</td><td>Sales Associate</td><td>Orlando</td><td>2026-12-27</td></tr>
+<tr><td>AAA Club Alliance</td><td>Retail Sales Associate (part-time)</td><td>West Chester</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>At-home Client Enrollment Associate</td><td>Huntington +1</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Client Experience Associate - Work From Home</td><td>Brookings</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Fully Remote - Client Experience Associate</td><td>Philadelphia</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Remote - Client Experience Associate</td><td>Tulsa +2</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Remote - Client Relations Associate</td><td>Horace</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Fully Remote Client Retention Associate</td><td>Bozeman</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Client Experience Associate</td><td>Brookside</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Client Relations Associate</td><td>Fort Collins +2</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home Client Retention Associate</td><td>Juneau</td><td>2026-12-27</td></tr>
+<tr><td>Weis Markets</td><td>Meat Sales Associate</td><td>157</td><td>2026-12-27</td></tr>
+<tr><td>Walmart</td><td>Fashion Team Associate</td><td>Miami</td><td>2026-12-27</td></tr>
+<tr><td>Walmart</td><td>General Merchandise Team Associate</td><td>Los Angeles</td><td>2026-12-27</td></tr>
+<tr><td>Crocs</td><td>Sales Associate, Changtai Plaza</td><td>Sh</td><td>2026-12-27</td></tr>
+<tr><td>Crocs</td><td>Sales Associate, Expo Place</td><td>Sh</td><td>2026-12-27</td></tr>
+<tr><td>The LEGO Group</td><td>Sales Associate</td><td>Columbus</td><td>2026-12-27</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate Ii-7</td><td>Orlando</td><td>2026-12-27</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate Iii</td><td>Virginia Beach</td><td>2026-12-27</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Sales Associate $16.50 Hr + Comm Bilingual A Plus</td><td>Denver</td><td>2026-12-27</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Sales Associate</td><td>Greensboro</td><td>2026-12-27</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Downtown Summerlin Sales Associate - Macys</td><td>Las Vegas</td><td>2026-12-27</td></tr>
+<tr><td>Kaltura</td><td>Sales Coordinator</td><td>Bnei Brak</td><td>2026-12-27</td></tr>
+<tr><td>Nordstrom</td><td>Commission Sales - Women's Apparel - Fashion Island</td><td>Los Angeles</td><td>2026-12-27</td></tr>
+<tr><td>Nordstrom</td><td>Commission Sales - Accessories - Alderwood Mall</td><td>Seattle</td><td>2026-12-27</td></tr>
+<tr><td>Nordstrom</td><td>Commission Sales - Women's Apparel - Century City</td><td>Los Angeles</td><td>2026-12-27</td></tr>
+<tr><td>Nordstrom</td><td>Seasonal Warehouse Associate- A Shift: Tues-fri 5am-3:30pm- Ssa</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Ann Taylor</td><td>Sales Associate Key</td><td>Peoria</td><td>2026-12-27</td></tr>
+<tr><td>Ann Taylor</td><td>Associate, Riceland Pavilion</td><td>Houston</td><td>2026-12-27</td></tr>
+<tr><td>Hyperion Materials & Technologies</td><td>Territory Sales Associate</td><td>Concord</td><td>2026-12-27</td></tr>
+<tr><td>Stoneway Electric Supply</td><td>Warehouse Associate</td><td>Charlotte</td><td>2026-12-27</td></tr>
+<tr><td>GBMC HealthCare</td><td>Environmental Service Associate - 10:00 Pm - 6:30 Am - Full-time</td><td>Gbmc Hospital</td><td>2026-12-27</td></tr>
+<tr><td>Lowes Companies Inc</td><td>Full Time - Sales Associate - Electrical & Lighting - Day</td><td>Hatfield</td><td>2026-12-27</td></tr>
+<tr><td>Lowes Companies Inc</td><td>Full Time - Sales Associate - Flooring - Closing</td><td>Asheville</td><td>2026-12-27</td></tr>
+<tr><td>Lowe's Companies Inc</td><td>Full Time - Merchandising Service Associate - Day</td><td>Albany (Northway Mall)</td><td>2026-12-27</td></tr>
+<tr><td>The William Carter Company</td><td>Sales Associate</td><td>Nashua</td><td>2026-12-27</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Ausbildung Zum Verkäufer Frische (m/w/d) 2027</td><td>Schwerte</td><td>2026-12-27</td></tr>
+<tr><td>Kaufland Stiftung & Co. KG</td><td>Verkäufer In Teilzeit (m/w/d)</td><td>MüLheim An Der Ruhr</td><td>2026-12-27</td></tr>
+<tr><td>Four Seasons Hotels & Resorts</td><td>Sales Coordinator</td><td>Anguilla</td><td>2026-12-27</td></tr>
+<tr><td>Prada</td><td>Prada Stock Associate New York Saks 5th Avenue (donna/women's Shoes)</td><td>New York +1</td><td>2026-12-27</td></tr>
+<tr><td>TJX Australia (TK Maxx)</td><td>Retail Merchandise Associate Mccandless Now Hiring</td><td>Gibsonia</td><td>2026-12-27</td></tr>
+<tr><td>IKEA</td><td>Retail Sales Associate - Warehouse - Full Time</td><td>Los Angeles</td><td>2026-12-27</td></tr>
+<tr><td>Lidl Ltd</td><td>Verkäufer 10-20 Std./woche Teilzeit (m/w/d)</td><td>United States</td><td>2026-12-27</td></tr>
+<tr><td>Canteen</td><td>Warehouse/delivery (full Time)</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Rogers Communications Inc</td><td>Sales Associate</td><td>Lasalle</td><td>2026-12-27</td></tr>
+<tr><td>Macy's</td><td>Retail Sales Associate, Old Orchard - Full Time</td><td>Chicago</td><td>2026-12-27</td></tr>
+<tr><td>Macy's</td><td>Retail Sales Associate, Boca Raton Town Center - Full Time</td><td>Miami</td><td>2026-12-27</td></tr>
+<tr><td>Macy's</td><td>Retail Sales Associate - Womens Shoes, Green Acres - Part Time</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>W. W. Grainger</td><td>Branch Sales Associate (part Time 20) West Palm Beach, Fl</td><td>Port St Lucie</td><td>2026-12-27</td></tr>
+<tr><td>Grainger</td><td>Branch Sales Associate Part Time 20 Garland, Tx</td><td>Dallas</td><td>2026-12-27</td></tr>
+<tr><td>Grainger</td><td>Branch Sales Associate (part Time 20) West Palm Beach, Fl</td><td>Port St Lucie</td><td>2026-12-27</td></tr>
+<tr><td>AutoNation</td><td>Sales Associate - Ford Forth Worth (bryan Irvin Rd.)</td><td>Dallas</td><td>2026-12-27</td></tr>
+<tr><td>AutoNation</td><td>Sales Associate - Autonation Honda Lewisville</td><td>Dallas</td><td>2026-12-27</td></tr>
+<tr><td>AutoNation</td><td>Sales Associate Ecommerce/phone At Autonation Chevrolet North</td><td>Salt Lake City</td><td>2026-12-27</td></tr>
+<tr><td>Compass Group USA</td><td>Warehouse/delivery (full Time)</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Levy Restaurants</td><td>Sales Coordinator</td><td>Ga</td><td>2026-12-27</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant - Online Picker</td><td>Bolton</td><td>2026-12-27</td></tr>
+<tr><td>The Midcounties Co</td><td>Customer Service Assistant</td><td>Location</td><td>2026-12-27</td></tr>
+<tr><td>Bass Pro</td><td>Apparel Part Time</td><td>Dallas</td><td>2026-12-27</td></tr>
+<tr><td>Bass Pro</td><td>Sales Outfitter Women's Apparel- Part Time</td><td>California</td><td>2026-12-27</td></tr>
+<tr><td>La Fabril</td><td>Vendedor/a Detallista</td><td>United States</td><td>2026-12-27</td></tr>
+<tr><td>Bausch + Lomb</td><td>Customer Service Associate</td><td>All</td><td>2026-12-27</td></tr>
+<tr><td>The Bank of Nova Scotia</td><td>Customer Experience Associate - Richmond Financial Centre, Bc(30hours/week)</td><td>Richmond</td><td>2026-12-27</td></tr>
+<tr><td>Spectrum Paint</td><td>Counter Sales - Full Time - Charleston, Sc</td><td>Charleston</td><td>2026-12-27</td></tr>
+<tr><td>Amplity</td><td>Associate Specialist- Mountain/pacific Time Zones</td><td>Mountain Time Zones +1</td><td>2026-12-27</td></tr>
+<tr><td>Spectrum Paint</td><td>Counter Sales Associate - Full Time - Rocky Mount, Nc</td><td>Greenville</td><td>2026-12-27</td></tr>
+<tr><td>Spectrum Paint</td><td>Counter Sales Associate - Full Time - Blacksburg, Va</td><td>Roanoke</td><td>2026-12-27</td></tr>
+<tr><td>Spectrum Paint</td><td>Counter Sales Associate - Full Time - Richmond, Va</td><td>Va Richmond 58</td><td>2026-12-27</td></tr>
+<tr><td>Jimmy Fairly</td><td>Sales Associate - New York City (general Application)</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>LOVISA</td><td>Retail Sales Associate / Yorktown Shopping Center</td><td>Chicago</td><td>2026-12-27</td></tr>
+<tr><td>CB2</td><td>Sales Associate</td><td>Edina Galleria</td><td>2026-12-27</td></tr>
+<tr><td>Floor & Decor</td><td>Overnight Warehouse Associate</td><td>Chicago</td><td>2026-12-27</td></tr>
+<tr><td>Floor & Decor</td><td>Warehouse Associate</td><td>Denver</td><td>2026-12-27</td></tr>
+<tr><td>Floor & Decor</td><td>Retail Sales Associate (wood)</td><td>New Orleans</td><td>2026-12-27</td></tr>
+<tr><td>2020 Companies</td><td>Seasonal Retail Engagement Specialist</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Victoria's Secret</td><td>Seasonal Associate-south Shore</td><td>Massachusetts</td><td>2026-12-27</td></tr>
+<tr><td>Victoria’s Secret</td><td>Selling Associate-jersey Gardens Vs</td><td>Jersey Gardens</td><td>2026-12-27</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Part-time Client Experience Associate</td><td>Martinsburg +1</td><td>2026-12-27</td></tr>
+<tr><td>FRESENIUS MEDICAL CARE</td><td>Clinic Administrative Assistant</td><td>San Antonio</td><td>2026-12-27</td></tr>
+<tr><td>PSU Staff</td><td>Coordinator For Aquatics</td><td>Penn State University Park</td><td>2026-12-27</td></tr>
+<tr><td>Regal Cinemas</td><td>*open Availability* Hourly Deputy Gm (starting @ $25/hour Plus Benefits)</td><td>Key West</td><td>2026-12-27</td></tr>
+<tr><td>TJX Australia (TK Maxx)</td><td>Admin Asst Ii</td><td>Indianapolis</td><td>2026-12-27</td></tr>
+<tr><td>University of Colorado Boulder</td><td>Advancement Assistant, Campaign Planning And Strategy</td><td>Longmont</td><td>2026-12-27</td></tr>
+<tr><td>Cummins</td><td>Administrative Associate - Level Ii - Service</td><td>Birmingham</td><td>2026-12-27</td></tr>
+<tr><td>American Furniture Warehouse</td><td>Traffic Administrative Assistant</td><td>Houston</td><td>2026-12-27</td></tr>
+<tr><td>Cummins</td><td>Administrative Associate - Level Iii - Service</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Encompass Health</td><td>Case Management Assistant</td><td>Pensacola</td><td>2026-12-27</td></tr>
+<tr><td>City Wide Facility Solutions</td><td>Business Development Specialist</td><td>Seattle</td><td>2026-12-27</td></tr>
+<tr><td>PERSOLKELLY</td><td>Executive Assistant - Temp</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>NOVEX ORGANIZATION</td><td>Events & Brand Associate</td><td>Islandwide</td><td>2026-12-27</td></tr>
+<tr><td>GROWTH SYNDICATE</td><td>(FULL / PART TIME) Events & Marketing Associate 🎯 High Commissions + Entry Level</td><td>Islandwide</td><td>2026-12-27</td></tr>
+<tr><td>Plan International Inc</td><td>Supply Chain Strengthening Coordinator</td><td>Virtually Support</td><td>2026-12-27</td></tr>
+<tr><td>AptarGroup Inc</td><td>Safety Coordinator (2nd Shift)</td><td>All</td><td>2026-12-27</td></tr>
+<tr><td>Circle K</td><td>Store Assistant (non-bonused)</td><td>Dallas</td><td>2026-12-27</td></tr>
+<tr><td>TMRW Sports</td><td>Administrative Assistant</td><td>Orlando</td><td>2026-12-27</td></tr>
+<tr><td>Uclahealth</td><td>Administrative Assistant - Pfleger Liver And General Surgery</td><td>Los Angeles</td><td>2026-12-27</td></tr>
+<tr><td>New England Eye Center (Tufts Medicine)</td><td>Administrative Coordinator - Cancer Center - Stoneham</td><td>Boston</td><td>2026-12-27</td></tr>
+<tr><td>Seaboard Marine</td><td>Administrative Assistant – Portmiami</td><td>Miami</td><td>2026-12-27</td></tr>
+<tr><td>Smallgirlspr2</td><td>Experiential Coordinator</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Orchestra</td><td>Experiential Coordinator</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Aviation Institute of Maintenance</td><td>Amt Education Program Coordinator</td><td>New York</td><td>2026-12-27</td></tr>
+<tr><td>Alliance Defending Freedom</td><td>Legal Administrative Assistant</td><td>Philadelphia</td><td>2026-12-27</td></tr>
+<tr><td>Texas A&M University</td><td>Program Coordinator I</td><td>College Station</td><td>2026-12-27</td></tr>
+<tr><td>Private Equity Insights</td><td>Graduate events management</td><td>Columbus</td><td>2026-12-27</td></tr>
+<tr><td>Eaton</td><td>Purchasing Assistant</td><td>Reynosa +1</td><td>2026-12-27</td></tr>
 </table>
